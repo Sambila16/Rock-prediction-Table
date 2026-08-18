@@ -1,0 +1,2344 @@
+Image_Index,Predicted_Rock,Probability,Recommended_Use
+0,Breccia,0.06,Unknown / further analysis
+1,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+2,Greenschist,0.052,Construction (decorative stone / aggregate)
+3,Carbonatite,0.077,Unknown / further analysis
+4,Andesite,0.063,Unknown / further analysis
+5,Breccia,0.051,Unknown / further analysis
+6,Breccia,0.072,Unknown / further analysis
+7,Tephrite,0.113,Construction (road aggregate)
+8,Mudstone,0.097,Construction (brick and clay material)
+9,Evaporite,0.068,Unknown / further analysis
+10,Breccia,0.1,Unknown / further analysis
+11,Greenschist,0.057,Construction (decorative stone / aggregate)
+12,Breccia,0.074,Unknown / further analysis
+13,Breccia,0.057,Unknown / further analysis
+14,Oolite,0.071,Construction (limestone building stone)
+15,Chert,0.069,Unknown / further analysis
+16,Greenschist,0.065,Construction (decorative stone / aggregate)
+17,Andesite,0.088,Unknown / further analysis
+18,Turbidite,0.088,Construction (sedimentary rock aggregate)
+19,Evaporite,0.103,Unknown / further analysis
+20,Greenschist,0.08,Construction (decorative stone / aggregate)
+21,Travertine,0.088,Construction (decorative building stone)
+22,Mudstone,0.09,Construction (brick and clay material)
+23,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+24,Marble,0.115,Construction (decorative stone / flooring / sculpture)
+25,Chert,0.067,Unknown / further analysis
+26,Oil_shale,0.115,Mining (petroleum and hydrocarbon extraction)
+27,Tuff,0.098,Construction (lightweight building stone)
+28,Mudstone,0.066,Construction (brick and clay material)
+29,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+30,Carbonatite,0.062,Unknown / further analysis
+31,Breccia,0.089,Unknown / further analysis
+0,Greywacke,0.062,Construction (building stone / aggregate)
+1,Greenschist,0.059,Construction (decorative stone / aggregate)
+2,Breccia,0.079,Unknown / further analysis
+3,Breccia,0.066,Unknown / further analysis
+4,Breccia,0.05,Unknown / further analysis
+5,Andesite,0.056,Unknown / further analysis
+6,Chert,0.058,Unknown / further analysis
+7,Siltstone,0.064,Construction (building stone / aggregate)
+8,Shale,0.071,Construction (brick and cement production)
+9,Greywacke,0.099,Construction (building stone / aggregate)
+10,Mudstone,0.06,Construction (brick and clay material)
+11,Breccia,0.131,Unknown / further analysis
+12,Greenschist,0.071,Construction (decorative stone / aggregate)
+13,Carbonatite,0.072,Unknown / further analysis
+14,Tephrite,0.088,Construction (road aggregate)
+15,Mudstone,0.061,Construction (brick and clay material)
+16,Andesite,0.062,Unknown / further analysis
+17,Rhyolite,0.076,Construction (crushed stone / aggregate)
+18,Mudstone,0.081,Construction (brick and clay material)
+19,Carbonatite,0.047,Unknown / further analysis
+20,Tuff,0.055,Construction (lightweight building stone)
+21,Andesite,0.049,Unknown / further analysis
+22,Tephrite,0.094,Construction (road aggregate)
+23,Carbonatite,0.063,Unknown / further analysis
+24,Anthracite,0.056,Unknown / further analysis
+25,Oolite,0.058,Construction (limestone building stone)
+26,Breccia,0.066,Unknown / further analysis
+27,Greywacke,0.061,Construction (building stone / aggregate)
+28,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+29,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+30,Eclogite,0.097,Unknown / further analysis
+31,Marble,0.055,Construction (decorative stone / flooring / sculpture)
+0,Greenschist,0.059,Construction (decorative stone / aggregate)
+1,Breccia,0.082,Unknown / further analysis
+2,Mudstone,0.09,Construction (brick and clay material)
+3,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+4,Mudstone,0.088,Construction (brick and clay material)
+5,Greywacke,0.18,Construction (building stone / aggregate)
+6,Greywacke,0.093,Construction (building stone / aggregate)
+7,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+8,Chert,0.088,Unknown / further analysis
+9,Marble,0.089,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+11,Chert,0.064,Unknown / further analysis
+12,Andesite,0.059,Unknown / further analysis
+13,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+14,Siltstone,0.082,Construction (building stone / aggregate)
+15,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+16,Quartz_diorite,0.133,Construction (dimension stone)
+17,Talc_carbonate,0.07,Mining (talc mineral extraction)
+18,Tephrite,0.057,Construction (road aggregate)
+19,Greywacke,0.09,Construction (building stone / aggregate)
+20,Tephrite,0.063,Construction (road aggregate)
+21,Oil_shale,0.072,Mining (petroleum and hydrocarbon extraction)
+22,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+23,Greenschist,0.065,Construction (decorative stone / aggregate)
+24,Breccia,0.056,Unknown / further analysis
+25,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+26,Carbonatite,0.077,Unknown / further analysis
+27,Greenschist,0.089,Construction (decorative stone / aggregate)
+28,Chert,0.08,Unknown / further analysis
+29,Phyllite,0.063,Construction (roofing / decorative stone)
+30,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+31,Mudstone,0.055,Construction (brick and clay material)
+0,Marble,0.27,Construction (decorative stone / flooring / sculpture)
+1,Greenschist,0.105,Construction (decorative stone / aggregate)
+2,Chert,0.061,Unknown / further analysis
+3,Coal,0.05,Unknown / further analysis
+4,Mudstone,0.051,Construction (brick and clay material)
+5,Rhyolite,0.06,Construction (crushed stone / aggregate)
+6,Eclogite,0.132,Unknown / further analysis
+7,Marble,0.128,Construction (decorative stone / flooring / sculpture)
+8,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+9,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+10,Chert,0.091,Unknown / further analysis
+11,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+12,Andesite,0.068,Unknown / further analysis
+13,Andesite,0.065,Unknown / further analysis
+14,Carbonatite,0.083,Unknown / further analysis
+15,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+16,Breccia,0.075,Unknown / further analysis
+17,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+19,Amphibolite,0.041,Unknown / further analysis
+20,Marble,0.129,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+22,Carbonatite,0.067,Unknown / further analysis
+23,Carbonatite,0.073,Unknown / further analysis
+24,Rhyolite,0.063,Construction (crushed stone / aggregate)
+25,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+26,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+28,Siltstone,0.066,Construction (building stone / aggregate)
+29,Oolite,0.093,Construction (limestone building stone)
+30,Marble,0.109,Construction (decorative stone / flooring / sculpture)
+31,Marble,0.052,Construction (decorative stone / flooring / sculpture)
+0,Marble,0.126,Construction (decorative stone / flooring / sculpture)
+1,Marble,0.119,Construction (decorative stone / flooring / sculpture)
+2,Greenschist,0.055,Construction (decorative stone / aggregate)
+3,Carbonatite,0.107,Unknown / further analysis
+4,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+5,Mudstone,0.052,Construction (brick and clay material)
+6,Breccia,0.104,Unknown / further analysis
+7,Marble,0.106,Construction (decorative stone / flooring / sculpture)
+8,Carbonatite,0.059,Unknown / further analysis
+9,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+10,Mudstone,0.059,Construction (brick and clay material)
+11,Greywacke,0.121,Construction (building stone / aggregate)
+12,Greywacke,0.075,Construction (building stone / aggregate)
+13,Marble,0.14,Construction (decorative stone / flooring / sculpture)
+14,Breccia,0.064,Unknown / further analysis
+15,Talc_carbonate,0.065,Mining (talc mineral extraction)
+16,Greenschist,0.069,Construction (decorative stone / aggregate)
+17,Gneiss,0.061,Construction (dimension stone / building stone)
+18,Chert,0.066,Unknown / further analysis
+19,Rhyolite,0.092,Construction (crushed stone / aggregate)
+20,Rhyolite,0.063,Construction (crushed stone / aggregate)
+21,Chalk,0.065,Unknown / further analysis
+22,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+23,Mudstone,0.07,Construction (brick and clay material)
+24,Talc_carbonate,0.061,Mining (talc mineral extraction)
+25,Tuff,0.064,Construction (lightweight building stone)
+26,Marble,0.067,Construction (decorative stone / flooring / sculpture)
+27,Rhyolite,0.067,Construction (crushed stone / aggregate)
+28,Andesite,0.064,Unknown / further analysis
+29,Greywacke,0.083,Construction (building stone / aggregate)
+30,Greenschist,0.075,Construction (decorative stone / aggregate)
+31,Carbonatite,0.062,Unknown / further analysis
+0,Chert,0.087,Unknown / further analysis
+1,Diamictite,0.065,Unknown / further analysis
+2,Oolite,0.061,Construction (limestone building stone)
+3,Oolite,0.069,Construction (limestone building stone)
+4,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+5,Siltstone,0.071,Construction (building stone / aggregate)
+6,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+7,Tuff,0.058,Construction (lightweight building stone)
+8,Carbonatite,0.071,Unknown / further analysis
+9,Oolite,0.093,Construction (limestone building stone)
+10,Chert,0.091,Unknown / further analysis
+11,Greenschist,0.09,Construction (decorative stone / aggregate)
+12,Marble,0.193,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+15,Basalt,0.055,Unknown / further analysis
+16,Oolite,0.064,Construction (limestone building stone)
+17,Travertine,0.046,Construction (decorative building stone)
+18,Anthracite,0.081,Unknown / further analysis
+19,Oil_shale,0.078,Mining (petroleum and hydrocarbon extraction)
+20,Anthracite,0.078,Unknown / further analysis
+21,Breccia,0.083,Unknown / further analysis
+22,Eclogite,0.075,Unknown / further analysis
+23,Oolite,0.069,Construction (limestone building stone)
+24,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+25,Greenschist,0.077,Construction (decorative stone / aggregate)
+26,Chert,0.08,Unknown / further analysis
+27,Evaporite,0.052,Unknown / further analysis
+28,Oolite,0.066,Construction (limestone building stone)
+29,Greenschist,0.056,Construction (decorative stone / aggregate)
+30,Rhyolite,0.079,Construction (crushed stone / aggregate)
+31,Amphibolite,0.057,Unknown / further analysis
+0,Carbonatite,0.188,Unknown / further analysis
+1,Oolite,0.141,Construction (limestone building stone)
+2,Greenschist,0.079,Construction (decorative stone / aggregate)
+3,Mudstone,0.093,Construction (brick and clay material)
+4,Amphibolite,0.051,Unknown / further analysis
+5,Greenschist,0.064,Construction (decorative stone / aggregate)
+6,Tuff,0.052,Construction (lightweight building stone)
+7,Tephrite,0.118,Construction (road aggregate)
+8,Andesite,0.044,Unknown / further analysis
+9,Greenschist,0.094,Construction (decorative stone / aggregate)
+10,Greenschist,0.074,Construction (decorative stone / aggregate)
+11,Tuff,0.069,Construction (lightweight building stone)
+12,Tephrite,0.063,Construction (road aggregate)
+13,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+14,Rhyolite,0.066,Construction (crushed stone / aggregate)
+15,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+16,Siltstone,0.117,Construction (building stone / aggregate)
+17,Pegmatite,0.052,"Mining (rare minerals such as lithium, feldspar)"
+18,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+19,Carbonatite,0.111,Unknown / further analysis
+20,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+21,Tuff,0.063,Construction (lightweight building stone)
+22,Oolite,0.07,Construction (limestone building stone)
+23,Eclogite,0.082,Unknown / further analysis
+24,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+25,Oolite,0.049,Construction (limestone building stone)
+26,Tephrite,0.058,Construction (road aggregate)
+27,Rhyolite,0.067,Construction (crushed stone / aggregate)
+28,Quartz_diorite,0.076,Construction (dimension stone)
+29,Limestone,0.057,Construction (cement production / building stone)
+30,Tephrite,0.088,Construction (road aggregate)
+31,Chalk,0.091,Unknown / further analysis
+0,Tuff,0.066,Construction (lightweight building stone)
+1,Tephrite,0.069,Construction (road aggregate)
+2,Rhyolite,0.099,Construction (crushed stone / aggregate)
+3,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+4,Siltstone,0.067,Construction (building stone / aggregate)
+5,Tephrite,0.074,Construction (road aggregate)
+6,Breccia,0.071,Unknown / further analysis
+7,Quartz_diorite,0.061,Construction (dimension stone)
+8,Tuff,0.173,Construction (lightweight building stone)
+9,Greenschist,0.067,Construction (decorative stone / aggregate)
+10,Greenschist,0.063,Construction (decorative stone / aggregate)
+11,Tuff,0.078,Construction (lightweight building stone)
+12,Carbonatite,0.046,Unknown / further analysis
+13,Andesite,0.102,Unknown / further analysis
+14,Siltstone,0.061,Construction (building stone / aggregate)
+15,Chalk,0.06,Unknown / further analysis
+16,Marble,0.108,Construction (decorative stone / flooring / sculpture)
+17,Andesite,0.081,Unknown / further analysis
+18,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+19,Greenschist,0.089,Construction (decorative stone / aggregate)
+20,Tuff,0.053,Construction (lightweight building stone)
+21,Greenschist,0.08,Construction (decorative stone / aggregate)
+22,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+23,Greenschist,0.103,Construction (decorative stone / aggregate)
+24,Marble,0.091,Construction (decorative stone / flooring / sculpture)
+25,Shale,0.076,Construction (brick and cement production)
+26,Oolite,0.071,Construction (limestone building stone)
+27,Marble,0.156,Construction (decorative stone / flooring / sculpture)
+28,Chert,0.063,Unknown / further analysis
+29,Andesite,0.057,Unknown / further analysis
+30,Greenschist,0.067,Construction (decorative stone / aggregate)
+31,Siltstone,0.069,Construction (building stone / aggregate)
+0,Andesite,0.099,Unknown / further analysis
+1,Tephrite,0.092,Construction (road aggregate)
+2,Amphibolite,0.097,Unknown / further analysis
+3,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+4,Turbidite,0.053,Construction (sedimentary rock aggregate)
+5,Mudstone,0.067,Construction (brick and clay material)
+6,Rhyolite,0.054,Construction (crushed stone / aggregate)
+7,Quartz_diorite,0.06,Construction (dimension stone)
+8,Mudstone,0.061,Construction (brick and clay material)
+9,Chert,0.101,Unknown / further analysis
+10,Marble,0.051,Construction (decorative stone / flooring / sculpture)
+11,Siltstone,0.073,Construction (building stone / aggregate)
+12,Siltstone,0.055,Construction (building stone / aggregate)
+13,Rhyolite,0.076,Construction (crushed stone / aggregate)
+14,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+15,Chalk,0.058,Unknown / further analysis
+16,Greywacke,0.101,Construction (building stone / aggregate)
+17,Rhyolite,0.123,Construction (crushed stone / aggregate)
+18,Siltstone,0.125,Construction (building stone / aggregate)
+19,Rhyolite,0.111,Construction (crushed stone / aggregate)
+20,Shale,0.055,Construction (brick and cement production)
+21,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+22,Chert,0.065,Unknown / further analysis
+23,Carbonatite,0.081,Unknown / further analysis
+24,Marble,0.07,Construction (decorative stone / flooring / sculpture)
+25,Rhyolite,0.421,Construction (crushed stone / aggregate)
+26,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+27,Rhyolite,0.063,Construction (crushed stone / aggregate)
+28,Anthracite,0.066,Unknown / further analysis
+29,Tuff,0.104,Construction (lightweight building stone)
+30,Oolite,0.055,Construction (limestone building stone)
+31,Greenschist,0.054,Construction (decorative stone / aggregate)
+0,Oolite,0.067,Construction (limestone building stone)
+1,Shale,0.071,Construction (brick and cement production)
+2,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+3,Oolite,0.054,Construction (limestone building stone)
+4,Shale,0.049,Construction (brick and cement production)
+5,Marble,0.055,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+7,Siltstone,0.118,Construction (building stone / aggregate)
+8,Carbonatite,0.079,Unknown / further analysis
+9,Basalt,0.128,Unknown / further analysis
+10,Carbonatite,0.08,Unknown / further analysis
+11,Mudstone,0.098,Construction (brick and clay material)
+12,Greywacke,0.058,Construction (building stone / aggregate)
+13,Marble,0.091,Construction (decorative stone / flooring / sculpture)
+14,Greywacke,0.064,Construction (building stone / aggregate)
+15,Rhyolite,0.063,Construction (crushed stone / aggregate)
+16,Carbonatite,0.048,Unknown / further analysis
+17,Talc_carbonate,0.098,Mining (talc mineral extraction)
+18,Basalt,0.051,Unknown / further analysis
+19,Turbidite,0.082,Construction (sedimentary rock aggregate)
+20,Rhyolite,0.057,Construction (crushed stone / aggregate)
+21,Mudstone,0.076,Construction (brick and clay material)
+22,Carbonatite,0.071,Unknown / further analysis
+23,Chert,0.054,Unknown / further analysis
+24,Tuff,0.059,Construction (lightweight building stone)
+25,Carbonatite,0.054,Unknown / further analysis
+26,Carbonatite,0.086,Unknown / further analysis
+27,Chalk,0.063,Unknown / further analysis
+28,Shale,0.065,Construction (brick and cement production)
+29,Oolite,0.061,Construction (limestone building stone)
+30,Marble,0.126,Construction (decorative stone / flooring / sculpture)
+31,Basalt,0.077,Unknown / further analysis
+0,Tuff,0.085,Construction (lightweight building stone)
+1,Greenschist,0.061,Construction (decorative stone / aggregate)
+2,Rhyolite,0.093,Construction (crushed stone / aggregate)
+3,Carbonatite,0.097,Unknown / further analysis
+4,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+6,Oolite,0.081,Construction (limestone building stone)
+7,Oolite,0.077,Construction (limestone building stone)
+8,Carbonatite,0.115,Unknown / further analysis
+9,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+10,Greenschist,0.083,Construction (decorative stone / aggregate)
+11,Evaporite,0.059,Unknown / further analysis
+12,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+13,Evaporite,0.057,Unknown / further analysis
+14,Tuff,0.068,Construction (lightweight building stone)
+15,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.077,Construction (decorative stone / flooring / sculpture)
+17,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+18,Carbonatite,0.063,Unknown / further analysis
+19,Mudstone,0.068,Construction (brick and clay material)
+20,Oolite,0.058,Construction (limestone building stone)
+21,Oolite,0.071,Construction (limestone building stone)
+22,Mudstone,0.09,Construction (brick and clay material)
+23,Diamictite,0.071,Unknown / further analysis
+24,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+25,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+26,Greenschist,0.076,Construction (decorative stone / aggregate)
+27,Tuff,0.078,Construction (lightweight building stone)
+28,Oolite,0.091,Construction (limestone building stone)
+29,Oil_shale,0.099,Mining (petroleum and hydrocarbon extraction)
+30,Migmatite,0.084,Construction (decorative dimension stone)
+31,Shale,0.086,Construction (brick and cement production)
+0,Mudstone,0.056,Construction (brick and clay material)
+1,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+2,Breccia,0.068,Unknown / further analysis
+3,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+4,Greenschist,0.067,Construction (decorative stone / aggregate)
+5,Greywacke,0.067,Construction (building stone / aggregate)
+6,Amphibolite,0.054,Unknown / further analysis
+7,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+8,Greenschist,0.065,Construction (decorative stone / aggregate)
+9,Talc_carbonate,0.07,Mining (talc mineral extraction)
+10,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+11,Andesite,0.059,Unknown / further analysis
+12,Greywacke,0.081,Construction (building stone / aggregate)
+13,Chert,0.088,Unknown / further analysis
+14,Rhyolite,0.056,Construction (crushed stone / aggregate)
+15,Mudstone,0.088,Construction (brick and clay material)
+16,Mudstone,0.086,Construction (brick and clay material)
+17,Chert,0.061,Unknown / further analysis
+18,Eclogite,0.051,Unknown / further analysis
+19,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+20,Greenschist,0.059,Construction (decorative stone / aggregate)
+21,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+22,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+23,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+24,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+25,Rhyolite,0.102,Construction (crushed stone / aggregate)
+26,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.156,Construction (decorative stone / flooring / sculpture)
+28,Marble,0.089,Construction (decorative stone / flooring / sculpture)
+29,Coal,0.061,Unknown / further analysis
+30,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+31,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+0,Mudstone,0.079,Construction (brick and clay material)
+1,Marble,0.164,Construction (decorative stone / flooring / sculpture)
+2,Basalt,0.068,Unknown / further analysis
+3,Chert,0.051,Unknown / further analysis
+4,Greenschist,0.076,Construction (decorative stone / aggregate)
+5,Marble,0.052,Construction (decorative stone / flooring / sculpture)
+6,Oolite,0.084,Construction (limestone building stone)
+7,Greywacke,0.069,Construction (building stone / aggregate)
+8,Chert,0.047,Unknown / further analysis
+9,Breccia,0.057,Unknown / further analysis
+10,Greenschist,0.059,Construction (decorative stone / aggregate)
+11,Greenschist,0.075,Construction (decorative stone / aggregate)
+12,Oolite,0.082,Construction (limestone building stone)
+13,Breccia,0.063,Unknown / further analysis
+14,Oolite,0.073,Construction (limestone building stone)
+15,Marble,0.104,Construction (decorative stone / flooring / sculpture)
+16,Breccia,0.057,Unknown / further analysis
+17,Rhyolite,0.051,Construction (crushed stone / aggregate)
+18,Tuff,0.091,Construction (lightweight building stone)
+19,Rhyolite,0.063,Construction (crushed stone / aggregate)
+20,Rhyolite,0.063,Construction (crushed stone / aggregate)
+21,Tephrite,0.111,Construction (road aggregate)
+22,Oolite,0.09,Construction (limestone building stone)
+23,Tuff,0.12,Construction (lightweight building stone)
+24,Rhyolite,0.067,Construction (crushed stone / aggregate)
+25,Anthracite,0.057,Unknown / further analysis
+26,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+28,Mudstone,0.055,Construction (brick and clay material)
+29,Tephrite,0.062,Construction (road aggregate)
+30,Greywacke,0.079,Construction (building stone / aggregate)
+31,Oil_shale,0.069,Mining (petroleum and hydrocarbon extraction)
+0,Shale,0.084,Construction (brick and cement production)
+1,Evaporite,0.083,Unknown / further analysis
+2,Oil_shale,0.06,Mining (petroleum and hydrocarbon extraction)
+3,Tephrite,0.069,Construction (road aggregate)
+4,Tephrite,0.096,Construction (road aggregate)
+5,Talc_carbonate,0.05,Mining (talc mineral extraction)
+6,Greenschist,0.06,Construction (decorative stone / aggregate)
+7,Andesite,0.072,Unknown / further analysis
+8,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+9,Rhyolite,0.09,Construction (crushed stone / aggregate)
+10,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+11,Rhyolite,0.079,Construction (crushed stone / aggregate)
+12,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+13,Tephrite,0.062,Construction (road aggregate)
+14,Greenschist,0.055,Construction (decorative stone / aggregate)
+15,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.127,Construction (decorative stone / flooring / sculpture)
+17,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+18,Tuff,0.102,Construction (lightweight building stone)
+19,Oolite,0.122,Construction (limestone building stone)
+20,Oolite,0.117,Construction (limestone building stone)
+21,Chert,0.096,Unknown / further analysis
+22,Carbonatite,0.078,Unknown / further analysis
+23,Breccia,0.062,Unknown / further analysis
+24,Chert,0.057,Unknown / further analysis
+25,Pyroxenite,0.067,Mining (chromium and ultramafic minerals)
+26,Mudstone,0.058,Construction (brick and clay material)
+27,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+28,Chert,0.101,Unknown / further analysis
+29,Carbonatite,0.088,Unknown / further analysis
+30,Carbonatite,0.068,Unknown / further analysis
+31,Siltstone,0.065,Construction (building stone / aggregate)
+0,Shale,0.059,Construction (brick and cement production)
+1,Rhyolite,0.072,Construction (crushed stone / aggregate)
+2,Rhyolite,0.537,Construction (crushed stone / aggregate)
+3,Breccia,0.051,Unknown / further analysis
+4,Carbonatite,0.1,Unknown / further analysis
+5,Oolite,0.081,Construction (limestone building stone)
+6,Talc_carbonate,0.049,Mining (talc mineral extraction)
+7,Rhyolite,0.093,Construction (crushed stone / aggregate)
+8,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+9,Phyllite,0.09,Construction (roofing / decorative stone)
+10,Carbonatite,0.065,Unknown / further analysis
+11,Carbonatite,0.068,Unknown / further analysis
+12,Greywacke,0.104,Construction (building stone / aggregate)
+13,Greywacke,0.085,Construction (building stone / aggregate)
+14,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+15,Greywacke,0.129,Construction (building stone / aggregate)
+16,Shale,0.093,Construction (brick and cement production)
+17,Mudstone,0.093,Construction (brick and clay material)
+18,Diamictite,0.064,Unknown / further analysis
+19,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+21,Anthracite,0.055,Unknown / further analysis
+22,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+23,Marble,0.151,Construction (decorative stone / flooring / sculpture)
+24,Turbidite,0.064,Construction (sedimentary rock aggregate)
+25,Carbonatite,0.109,Unknown / further analysis
+26,Turbidite,0.086,Construction (sedimentary rock aggregate)
+27,Shale,0.063,Construction (brick and cement production)
+28,Marble,0.116,Construction (decorative stone / flooring / sculpture)
+29,Greywacke,0.063,Construction (building stone / aggregate)
+30,Basalt,0.078,Unknown / further analysis
+31,Marble,0.199,Construction (decorative stone / flooring / sculpture)
+0,Greenschist,0.047,Construction (decorative stone / aggregate)
+1,Siltstone,0.073,Construction (building stone / aggregate)
+2,Shale,0.087,Construction (brick and cement production)
+3,Greenschist,0.058,Construction (decorative stone / aggregate)
+4,Tuff,0.078,Construction (lightweight building stone)
+5,Eclogite,0.089,Unknown / further analysis
+6,Shale,0.084,Construction (brick and cement production)
+7,Evaporite,0.055,Unknown / further analysis
+8,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+9,Tuff,0.05,Construction (lightweight building stone)
+10,Carbonatite,0.062,Unknown / further analysis
+11,Chert,0.071,Unknown / further analysis
+12,Turbidite,0.082,Construction (sedimentary rock aggregate)
+13,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.095,Construction (decorative stone / flooring / sculpture)
+15,Carbonatite,0.138,Unknown / further analysis
+16,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+17,Talc_carbonate,0.051,Mining (talc mineral extraction)
+18,Siltstone,0.066,Construction (building stone / aggregate)
+19,Greywacke,0.043,Construction (building stone / aggregate)
+20,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+21,Siltstone,0.09,Construction (building stone / aggregate)
+22,Carbonatite,0.075,Unknown / further analysis
+23,Rhyolite,0.059,Construction (crushed stone / aggregate)
+24,Greenschist,0.105,Construction (decorative stone / aggregate)
+25,Greywacke,0.055,Construction (building stone / aggregate)
+26,Marble,0.048,Construction (decorative stone / flooring / sculpture)
+27,Chert,0.093,Unknown / further analysis
+28,Siltstone,0.054,Construction (building stone / aggregate)
+29,Basalt,0.06,Unknown / further analysis
+30,Marble,0.05,Construction (decorative stone / flooring / sculpture)
+31,Carbonatite,0.073,Unknown / further analysis
+0,Rhyolite,0.079,Construction (crushed stone / aggregate)
+1,Marble,0.043,Construction (decorative stone / flooring / sculpture)
+2,Chert,0.081,Unknown / further analysis
+3,Chert,0.123,Unknown / further analysis
+4,Oolite,0.066,Construction (limestone building stone)
+5,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.154,Construction (decorative stone / flooring / sculpture)
+7,Rhyolite,0.068,Construction (crushed stone / aggregate)
+8,Chert,0.09,Unknown / further analysis
+9,Rhyolite,0.055,Construction (crushed stone / aggregate)
+10,Greywacke,0.045,Construction (building stone / aggregate)
+11,Carbonatite,0.124,Unknown / further analysis
+12,Rhyolite,0.056,Construction (crushed stone / aggregate)
+13,Greywacke,0.055,Construction (building stone / aggregate)
+14,Rhyolite,0.087,Construction (crushed stone / aggregate)
+15,Oolite,0.081,Construction (limestone building stone)
+16,Oolite,0.064,Construction (limestone building stone)
+17,Shale,0.045,Construction (brick and cement production)
+18,Rhyolite,0.079,Construction (crushed stone / aggregate)
+19,Greywacke,0.061,Construction (building stone / aggregate)
+20,Mudstone,0.05,Construction (brick and clay material)
+21,Chert,0.097,Unknown / further analysis
+22,Greywacke,0.078,Construction (building stone / aggregate)
+23,Marble,0.161,Construction (decorative stone / flooring / sculpture)
+24,Greenschist,0.09,Construction (decorative stone / aggregate)
+25,Greenschist,0.061,Construction (decorative stone / aggregate)
+26,Turbidite,0.035,Construction (sedimentary rock aggregate)
+27,Rhyolite,0.071,Construction (crushed stone / aggregate)
+28,Chalk,0.078,Unknown / further analysis
+29,Rhyolite,0.088,Construction (crushed stone / aggregate)
+30,Quartz_diorite,0.059,Construction (dimension stone)
+31,Eclogite,0.096,Unknown / further analysis
+0,Eclogite,0.063,Unknown / further analysis
+1,Chalk,0.053,Unknown / further analysis
+2,Oolite,0.085,Construction (limestone building stone)
+3,Anthracite,0.054,Unknown / further analysis
+4,Breccia,0.087,Unknown / further analysis
+5,Greywacke,0.045,Construction (building stone / aggregate)
+6,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+7,Tuff,0.116,Construction (lightweight building stone)
+8,Greenschist,0.069,Construction (decorative stone / aggregate)
+9,Eclogite,0.08,Unknown / further analysis
+10,Greenschist,0.087,Construction (decorative stone / aggregate)
+11,Oolite,0.076,Construction (limestone building stone)
+12,Greywacke,0.076,Construction (building stone / aggregate)
+13,Andesite,0.058,Unknown / further analysis
+14,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+15,Greenschist,0.115,Construction (decorative stone / aggregate)
+16,Andesite,0.079,Unknown / further analysis
+17,Chert,0.096,Unknown / further analysis
+18,Greywacke,0.07,Construction (building stone / aggregate)
+19,Chalk,0.051,Unknown / further analysis
+20,Oolite,0.121,Construction (limestone building stone)
+21,Siltstone,0.083,Construction (building stone / aggregate)
+22,Chert,0.051,Unknown / further analysis
+23,Amphibolite,0.059,Unknown / further analysis
+24,Greenschist,0.067,Construction (decorative stone / aggregate)
+25,Carbonatite,0.068,Unknown / further analysis
+26,Tephrite,0.077,Construction (road aggregate)
+27,Carbonatite,0.067,Unknown / further analysis
+28,Shale,0.097,Construction (brick and cement production)
+29,Greenschist,0.123,Construction (decorative stone / aggregate)
+30,Marble,0.11,Construction (decorative stone / flooring / sculpture)
+31,Tuff,0.062,Construction (lightweight building stone)
+0,Greywacke,0.083,Construction (building stone / aggregate)
+1,Tephrite,0.063,Construction (road aggregate)
+2,Andesite,0.086,Unknown / further analysis
+3,Tephrite,0.084,Construction (road aggregate)
+4,Greywacke,0.058,Construction (building stone / aggregate)
+5,Pumice,0.051,Construction (lightweight concrete aggregate)
+6,Tuff,0.077,Construction (lightweight building stone)
+7,Carbonatite,0.049,Unknown / further analysis
+8,Breccia,0.075,Unknown / further analysis
+9,Tuff,0.068,Construction (lightweight building stone)
+10,Rhyolite,0.063,Construction (crushed stone / aggregate)
+11,Chert,0.184,Unknown / further analysis
+12,Chert,0.073,Unknown / further analysis
+13,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+14,Greenschist,0.085,Construction (decorative stone / aggregate)
+15,Siltstone,0.112,Construction (building stone / aggregate)
+16,Oolite,0.094,Construction (limestone building stone)
+17,Chert,0.055,Unknown / further analysis
+18,Basalt,0.089,Unknown / further analysis
+19,Tephrite,0.086,Construction (road aggregate)
+20,Porphyry,0.119,Mining (copper and metal ore deposits)
+21,Chalk,0.069,Unknown / further analysis
+22,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+23,Anthracite,0.124,Unknown / further analysis
+24,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+25,Breccia,0.068,Unknown / further analysis
+26,Carbonatite,0.11,Unknown / further analysis
+27,Marble,0.157,Construction (decorative stone / flooring / sculpture)
+28,Chert,0.068,Unknown / further analysis
+29,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+30,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+31,Oil_shale,0.084,Mining (petroleum and hydrocarbon extraction)
+0,Carbonatite,0.07,Unknown / further analysis
+1,Eclogite,0.069,Unknown / further analysis
+2,Marble,0.108,Construction (decorative stone / flooring / sculpture)
+3,Marble,0.247,Construction (decorative stone / flooring / sculpture)
+4,Siltstone,0.114,Construction (building stone / aggregate)
+5,Chert,0.089,Unknown / further analysis
+6,Talc_carbonate,0.054,Mining (talc mineral extraction)
+7,Evaporite,0.082,Unknown / further analysis
+8,Breccia,0.099,Unknown / further analysis
+9,Carbonatite,0.057,Unknown / further analysis
+10,Tephrite,0.104,Construction (road aggregate)
+11,Rhyolite,0.088,Construction (crushed stone / aggregate)
+12,Coal,0.081,Unknown / further analysis
+13,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+14,Mudstone,0.074,Construction (brick and clay material)
+15,Carbonatite,0.101,Unknown / further analysis
+16,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+17,Pyroxenite,0.064,Mining (chromium and ultramafic minerals)
+18,Oil_shale,0.064,Mining (petroleum and hydrocarbon extraction)
+19,Oolite,0.067,Construction (limestone building stone)
+20,Talc_carbonate,0.087,Mining (talc mineral extraction)
+21,Carbonatite,0.233,Unknown / further analysis
+22,Carbonatite,0.107,Unknown / further analysis
+23,Tuff,0.052,Construction (lightweight building stone)
+24,Greywacke,0.066,Construction (building stone / aggregate)
+25,Turbidite,0.065,Construction (sedimentary rock aggregate)
+26,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+27,Oil_shale,0.08,Mining (petroleum and hydrocarbon extraction)
+28,Tuff,0.089,Construction (lightweight building stone)
+29,Tuff,0.096,Construction (lightweight building stone)
+30,Marble,0.119,Construction (decorative stone / flooring / sculpture)
+31,Marble,0.118,Construction (decorative stone / flooring / sculpture)
+0,Carbonatite,0.052,Unknown / further analysis
+1,Chert,0.059,Unknown / further analysis
+2,Rhyolite,0.086,Construction (crushed stone / aggregate)
+3,Evaporite,0.059,Unknown / further analysis
+4,Oolite,0.127,Construction (limestone building stone)
+5,Breccia,0.057,Unknown / further analysis
+6,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+7,Chert,0.067,Unknown / further analysis
+8,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+9,Oolite,0.081,Construction (limestone building stone)
+10,Oolite,0.109,Construction (limestone building stone)
+11,Oolite,0.101,Construction (limestone building stone)
+12,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.231,Construction (decorative stone / flooring / sculpture)
+15,Tuff,0.071,Construction (lightweight building stone)
+16,Tuff,0.063,Construction (lightweight building stone)
+17,Migmatite,0.057,Construction (decorative dimension stone)
+18,Greenschist,0.084,Construction (decorative stone / aggregate)
+19,Marble,0.117,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.099,Construction (decorative stone / flooring / sculpture)
+22,Carbonatite,0.085,Unknown / further analysis
+23,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+24,Breccia,0.059,Unknown / further analysis
+25,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+26,Marble,0.149,Construction (decorative stone / flooring / sculpture)
+27,Chert,0.081,Unknown / further analysis
+28,Marble,0.13,Construction (decorative stone / flooring / sculpture)
+29,Tephrite,0.085,Construction (road aggregate)
+30,Diamictite,0.071,Unknown / further analysis
+31,Oolite,0.074,Construction (limestone building stone)
+0,Carbonatite,0.075,Unknown / further analysis
+1,Marble,0.091,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+3,Chert,0.079,Unknown / further analysis
+4,Breccia,0.051,Unknown / further analysis
+5,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+7,Mudstone,0.056,Construction (brick and clay material)
+8,Oolite,0.1,Construction (limestone building stone)
+9,Tuff,0.125,Construction (lightweight building stone)
+10,Oolite,0.076,Construction (limestone building stone)
+11,Oolite,0.104,Construction (limestone building stone)
+12,Marble,0.127,Construction (decorative stone / flooring / sculpture)
+13,Greywacke,0.074,Construction (building stone / aggregate)
+14,Oolite,0.184,Construction (limestone building stone)
+15,Oolite,0.138,Construction (limestone building stone)
+16,Chert,0.073,Unknown / further analysis
+17,Greywacke,0.063,Construction (building stone / aggregate)
+18,Amphibolite,0.061,Unknown / further analysis
+19,Rhyolite,0.071,Construction (crushed stone / aggregate)
+20,Talc_carbonate,0.063,Mining (talc mineral extraction)
+21,Greenschist,0.05,Construction (decorative stone / aggregate)
+22,Mudstone,0.053,Construction (brick and clay material)
+23,Rhyolite,0.078,Construction (crushed stone / aggregate)
+24,Rhyolite,0.075,Construction (crushed stone / aggregate)
+25,Andesite,0.088,Unknown / further analysis
+26,Andesite,0.071,Unknown / further analysis
+27,Greenschist,0.075,Construction (decorative stone / aggregate)
+28,Chert,0.051,Unknown / further analysis
+29,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+30,Rhyolite,0.11,Construction (crushed stone / aggregate)
+31,Breccia,0.046,Unknown / further analysis
+0,Breccia,0.074,Unknown / further analysis
+1,Greenschist,0.11,Construction (decorative stone / aggregate)
+2,Eclogite,0.065,Unknown / further analysis
+3,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+4,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+5,Breccia,0.066,Unknown / further analysis
+6,Andesite,0.056,Unknown / further analysis
+7,Sandstone,0.066,Construction (building stone)
+8,Chert,0.058,Unknown / further analysis
+9,Breccia,0.106,Unknown / further analysis
+10,Marble,0.121,Construction (decorative stone / flooring / sculpture)
+11,Andesite,0.061,Unknown / further analysis
+12,Breccia,0.06,Unknown / further analysis
+13,Andesite,0.076,Unknown / further analysis
+14,Greenschist,0.061,Construction (decorative stone / aggregate)
+15,Basalt,0.056,Unknown / further analysis
+16,Andesite,0.08,Unknown / further analysis
+17,Tuff,0.081,Construction (lightweight building stone)
+18,Breccia,0.053,Unknown / further analysis
+19,Greywacke,0.067,Construction (building stone / aggregate)
+20,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+21,Talc_carbonate,0.095,Mining (talc mineral extraction)
+22,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+23,Andesite,0.105,Unknown / further analysis
+24,Andesite,0.057,Unknown / further analysis
+25,Marble,0.104,Construction (decorative stone / flooring / sculpture)
+26,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.097,Construction (decorative stone / flooring / sculpture)
+28,Breccia,0.054,Unknown / further analysis
+29,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+30,Limestone,0.06,Construction (cement production / building stone)
+31,Chert,0.065,Unknown / further analysis
+0,Marble,0.067,Construction (decorative stone / flooring / sculpture)
+1,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+2,Chert,0.062,Unknown / further analysis
+3,Breccia,0.078,Unknown / further analysis
+4,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+5,Basalt,0.1,Unknown / further analysis
+6,Carbonatite,0.05,Unknown / further analysis
+7,Oolite,0.059,Construction (limestone building stone)
+8,Turbidite,0.064,Construction (sedimentary rock aggregate)
+9,Marble,0.089,Construction (decorative stone / flooring / sculpture)
+10,Greywacke,0.067,Construction (building stone / aggregate)
+11,Chert,0.068,Unknown / further analysis
+12,Chert,0.08,Unknown / further analysis
+13,Oil_shale,0.054,Mining (petroleum and hydrocarbon extraction)
+14,Breccia,0.056,Unknown / further analysis
+15,Tuff,0.045,Construction (lightweight building stone)
+16,Carbonatite,0.068,Unknown / further analysis
+17,Oil_shale,0.08,Mining (petroleum and hydrocarbon extraction)
+18,Mudstone,0.065,Construction (brick and clay material)
+19,Marble,0.161,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+21,Eclogite,0.089,Unknown / further analysis
+22,Marble,0.05,Construction (decorative stone / flooring / sculpture)
+23,Chert,0.067,Unknown / further analysis
+24,Greenschist,0.046,Construction (decorative stone / aggregate)
+25,Breccia,0.078,Unknown / further analysis
+26,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+28,Greywacke,0.064,Construction (building stone / aggregate)
+29,Breccia,0.086,Unknown / further analysis
+30,Andesite,0.069,Unknown / further analysis
+31,Chalk,0.115,Unknown / further analysis
+0,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+1,Turbidite,0.065,Construction (sedimentary rock aggregate)
+2,Carbonatite,0.108,Unknown / further analysis
+3,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+4,Mudstone,0.05,Construction (brick and clay material)
+5,Turbidite,0.077,Construction (sedimentary rock aggregate)
+6,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+7,Turbidite,0.099,Construction (sedimentary rock aggregate)
+8,Rhyolite,0.063,Construction (crushed stone / aggregate)
+9,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+11,Mudstone,0.055,Construction (brick and clay material)
+12,Turbidite,0.105,Construction (sedimentary rock aggregate)
+13,Basalt,0.077,Unknown / further analysis
+14,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+15,Marble,0.111,Construction (decorative stone / flooring / sculpture)
+16,Amphibolite,0.063,Unknown / further analysis
+17,Chert,0.057,Unknown / further analysis
+18,Marble,0.159,Construction (decorative stone / flooring / sculpture)
+19,Basalt,0.111,Unknown / further analysis
+20,Rhyolite,0.078,Construction (crushed stone / aggregate)
+21,Carbonatite,0.088,Unknown / further analysis
+22,Marble,0.159,Construction (decorative stone / flooring / sculpture)
+23,Oolite,0.073,Construction (limestone building stone)
+24,Amphibolite,0.06,Unknown / further analysis
+25,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+26,Marble,0.106,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.098,Construction (decorative stone / flooring / sculpture)
+28,Turbidite,0.184,Construction (sedimentary rock aggregate)
+29,Oil_shale,0.077,Mining (petroleum and hydrocarbon extraction)
+30,Rhyolite,0.111,Construction (crushed stone / aggregate)
+31,Marble,0.129,Construction (decorative stone / flooring / sculpture)
+0,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+1,Mudstone,0.068,Construction (brick and clay material)
+2,Rhyolite,0.059,Construction (crushed stone / aggregate)
+3,Eclogite,0.118,Unknown / further analysis
+4,Shale,0.099,Construction (brick and cement production)
+5,Carbonatite,0.094,Unknown / further analysis
+6,Siltstone,0.081,Construction (building stone / aggregate)
+7,Coal,0.061,Unknown / further analysis
+8,Turbidite,0.083,Construction (sedimentary rock aggregate)
+9,Turbidite,0.084,Construction (sedimentary rock aggregate)
+10,Travertine,0.044,Construction (decorative building stone)
+11,Siltstone,0.08,Construction (building stone / aggregate)
+12,Breccia,0.06,Unknown / further analysis
+13,Rhyolite,0.082,Construction (crushed stone / aggregate)
+14,Eclogite,0.078,Unknown / further analysis
+15,Oil_shale,0.078,Mining (petroleum and hydrocarbon extraction)
+16,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+17,Quartz_monzonite,0.066,Construction (building stone / aggregate)
+18,Carbonatite,0.087,Unknown / further analysis
+19,Chert,0.062,Unknown / further analysis
+20,Greywacke,0.057,Construction (building stone / aggregate)
+21,Amphibolite,0.083,Unknown / further analysis
+22,Marble,0.048,Construction (decorative stone / flooring / sculpture)
+23,Basalt,0.116,Unknown / further analysis
+24,Rhyolite,0.177,Construction (crushed stone / aggregate)
+25,Chert,0.083,Unknown / further analysis
+26,Rhyolite,0.101,Construction (crushed stone / aggregate)
+27,Basalt,0.054,Unknown / further analysis
+28,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+29,Migmatite,0.065,Construction (decorative dimension stone)
+30,Oil_shale,0.078,Mining (petroleum and hydrocarbon extraction)
+31,Oolite,0.045,Construction (limestone building stone)
+0,Mudstone,0.093,Construction (brick and clay material)
+1,Greenschist,0.085,Construction (decorative stone / aggregate)
+2,Andesite,0.099,Unknown / further analysis
+3,Greenschist,0.088,Construction (decorative stone / aggregate)
+4,Greywacke,0.056,Construction (building stone / aggregate)
+5,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+7,Siltstone,0.049,Construction (building stone / aggregate)
+8,Porphyry,0.054,Mining (copper and metal ore deposits)
+9,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+10,Greenschist,0.063,Construction (decorative stone / aggregate)
+11,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+12,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+13,Amphibolite,0.065,Unknown / further analysis
+14,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+15,Amphibolite,0.063,Unknown / further analysis
+16,Chert,0.094,Unknown / further analysis
+17,Diamictite,0.067,Unknown / further analysis
+18,Rhyolite,0.096,Construction (crushed stone / aggregate)
+19,Greenschist,0.053,Construction (decorative stone / aggregate)
+20,Tuff,0.085,Construction (lightweight building stone)
+21,Breccia,0.069,Unknown / further analysis
+22,Basalt,0.065,Unknown / further analysis
+23,Carbonatite,0.108,Unknown / further analysis
+24,Chert,0.07,Unknown / further analysis
+25,Carbonatite,0.114,Unknown / further analysis
+26,Marble,0.136,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+28,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+29,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+30,Mudstone,0.077,Construction (brick and clay material)
+31,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+0,Breccia,0.057,Unknown / further analysis
+1,Oil_shale,0.074,Mining (petroleum and hydrocarbon extraction)
+2,Gneiss,0.068,Construction (dimension stone / building stone)
+3,Marble,0.194,Construction (decorative stone / flooring / sculpture)
+4,Basalt,0.063,Unknown / further analysis
+5,Chert,0.052,Unknown / further analysis
+6,Marble,0.083,Construction (decorative stone / flooring / sculpture)
+7,Oolite,0.089,Construction (limestone building stone)
+8,Carbonatite,0.056,Unknown / further analysis
+9,Diamictite,0.085,Unknown / further analysis
+10,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+11,Anthracite,0.064,Unknown / further analysis
+12,Mudstone,0.1,Construction (brick and clay material)
+13,Oolite,0.149,Construction (limestone building stone)
+14,Eclogite,0.054,Unknown / further analysis
+15,Greenschist,0.062,Construction (decorative stone / aggregate)
+16,Oolite,0.065,Construction (limestone building stone)
+17,Greenschist,0.11,Construction (decorative stone / aggregate)
+18,Chert,0.057,Unknown / further analysis
+19,Greenschist,0.05,Construction (decorative stone / aggregate)
+20,Breccia,0.139,Unknown / further analysis
+21,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+22,Breccia,0.084,Unknown / further analysis
+23,Chert,0.078,Unknown / further analysis
+24,Breccia,0.071,Unknown / further analysis
+25,Chert,0.056,Unknown / further analysis
+26,Diamictite,0.067,Unknown / further analysis
+27,Breccia,0.104,Unknown / further analysis
+28,Andesite,0.069,Unknown / further analysis
+29,Greenschist,0.088,Construction (decorative stone / aggregate)
+30,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+31,Siltstone,0.086,Construction (building stone / aggregate)
+0,Greenschist,0.075,Construction (decorative stone / aggregate)
+1,Eclogite,0.08,Unknown / further analysis
+2,Anthracite,0.081,Unknown / further analysis
+3,Carbonatite,0.062,Unknown / further analysis
+4,Tuff,0.095,Construction (lightweight building stone)
+5,Carbonatite,0.055,Unknown / further analysis
+6,Greenschist,0.09,Construction (decorative stone / aggregate)
+7,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+8,Carbonatite,0.071,Unknown / further analysis
+9,Anthracite,0.149,Unknown / further analysis
+10,Rhyolite,0.595,Construction (crushed stone / aggregate)
+11,Anthracite,0.08,Unknown / further analysis
+12,Carbonatite,0.056,Unknown / further analysis
+13,Breccia,0.07,Unknown / further analysis
+14,Andesite,0.115,Unknown / further analysis
+15,Carbonatite,0.055,Unknown / further analysis
+16,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+17,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+18,Oolite,0.071,Construction (limestone building stone)
+19,Chert,0.05,Unknown / further analysis
+20,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+21,Tuff,0.085,Construction (lightweight building stone)
+22,Chalk,0.093,Unknown / further analysis
+23,Migmatite,0.107,Construction (decorative dimension stone)
+24,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+25,Carbonatite,0.079,Unknown / further analysis
+26,Anthracite,0.062,Unknown / further analysis
+27,Greenschist,0.07,Construction (decorative stone / aggregate)
+28,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+29,Breccia,0.063,Unknown / further analysis
+30,Carbonatite,0.079,Unknown / further analysis
+31,Breccia,0.053,Unknown / further analysis
+0,Chert,0.063,Unknown / further analysis
+1,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+2,Breccia,0.092,Unknown / further analysis
+3,Anthracite,0.075,Unknown / further analysis
+4,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.048,Construction (decorative stone / flooring / sculpture)
+6,Breccia,0.043,Unknown / further analysis
+7,Tephrite,0.083,Construction (road aggregate)
+8,Evaporite,0.061,Unknown / further analysis
+9,Tuff,0.062,Construction (lightweight building stone)
+10,Rhyolite,0.075,Construction (crushed stone / aggregate)
+11,Carbonatite,0.046,Unknown / further analysis
+12,Carbonatite,0.054,Unknown / further analysis
+13,Oil_shale,0.075,Mining (petroleum and hydrocarbon extraction)
+14,Greywacke,0.059,Construction (building stone / aggregate)
+15,Diamictite,0.051,Unknown / further analysis
+16,Carbonatite,0.131,Unknown / further analysis
+17,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+18,Oolite,0.09,Construction (limestone building stone)
+19,Greenschist,0.059,Construction (decorative stone / aggregate)
+20,Siltstone,0.104,Construction (building stone / aggregate)
+21,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+22,Carbonatite,0.066,Unknown / further analysis
+23,Chert,0.078,Unknown / further analysis
+24,Greywacke,0.09,Construction (building stone / aggregate)
+25,Oil_shale,0.071,Mining (petroleum and hydrocarbon extraction)
+26,Greywacke,0.088,Construction (building stone / aggregate)
+27,Chert,0.064,Unknown / further analysis
+28,Breccia,0.058,Unknown / further analysis
+29,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+30,Oolite,0.131,Construction (limestone building stone)
+31,Rhyolite,0.073,Construction (crushed stone / aggregate)
+0,Andesite,0.066,Unknown / further analysis
+1,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+3,Greenschist,0.051,Construction (decorative stone / aggregate)
+4,Migmatite,0.055,Construction (decorative dimension stone)
+5,Carbonatite,0.068,Unknown / further analysis
+6,Carbonatite,0.077,Unknown / further analysis
+7,Greywacke,0.099,Construction (building stone / aggregate)
+8,Chert,0.069,Unknown / further analysis
+9,Carbonatite,0.088,Unknown / further analysis
+10,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+11,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+12,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.219,Construction (decorative stone / flooring / sculpture)
+14,Tuff,0.102,Construction (lightweight building stone)
+15,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+16,Turbidite,0.088,Construction (sedimentary rock aggregate)
+17,Anthracite,0.057,Unknown / further analysis
+18,Breccia,0.056,Unknown / further analysis
+19,Carbonatite,0.052,Unknown / further analysis
+20,Carbonatite,0.057,Unknown / further analysis
+21,Carbonatite,0.102,Unknown / further analysis
+22,Greywacke,0.119,Construction (building stone / aggregate)
+23,Andesite,0.08,Unknown / further analysis
+24,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+25,Carbonatite,0.079,Unknown / further analysis
+26,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+27,Basalt,0.053,Unknown / further analysis
+28,Marble,0.141,Construction (decorative stone / flooring / sculpture)
+29,Andesite,0.077,Unknown / further analysis
+30,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+31,Andesite,0.085,Unknown / further analysis
+0,Breccia,0.06,Unknown / further analysis
+1,Oil_shale,0.082,Mining (petroleum and hydrocarbon extraction)
+2,Breccia,0.123,Unknown / further analysis
+3,Mudstone,0.047,Construction (brick and clay material)
+4,Andesite,0.068,Unknown / further analysis
+5,Marble,0.143,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+7,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+8,Carbonatite,0.105,Unknown / further analysis
+9,Evaporite,0.081,Unknown / further analysis
+10,Marble,0.128,Construction (decorative stone / flooring / sculpture)
+11,Marble,0.1,Construction (decorative stone / flooring / sculpture)
+12,Slate,0.055,Construction (roof tiles / floor tiles)
+13,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.048,Construction (decorative stone / flooring / sculpture)
+15,Oolite,0.052,Construction (limestone building stone)
+16,Mudstone,0.058,Construction (brick and clay material)
+17,Oolite,0.081,Construction (limestone building stone)
+18,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+19,Chert,0.064,Unknown / further analysis
+20,Oil_shale,0.099,Mining (petroleum and hydrocarbon extraction)
+21,Carbonatite,0.067,Unknown / further analysis
+22,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+23,Phyllite,0.059,Construction (roofing / decorative stone)
+24,Marble,0.083,Construction (decorative stone / flooring / sculpture)
+25,Turbidite,0.112,Construction (sedimentary rock aggregate)
+26,Marble,0.155,Construction (decorative stone / flooring / sculpture)
+27,Chalk,0.067,Unknown / further analysis
+28,Basalt,0.087,Unknown / further analysis
+29,Greenschist,0.057,Construction (decorative stone / aggregate)
+30,Marble,0.139,Construction (decorative stone / flooring / sculpture)
+31,Marble,0.163,Construction (decorative stone / flooring / sculpture)
+0,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+1,Oil_shale,0.089,Mining (petroleum and hydrocarbon extraction)
+2,Tuff,0.076,Construction (lightweight building stone)
+3,Carbonatite,0.061,Unknown / further analysis
+4,Marble,0.077,Construction (decorative stone / flooring / sculpture)
+5,Breccia,0.053,Unknown / further analysis
+6,Basalt,0.063,Unknown / further analysis
+7,Basalt,0.069,Unknown / further analysis
+8,Andesite,0.094,Unknown / further analysis
+9,Breccia,0.05,Unknown / further analysis
+10,Carbonatite,0.059,Unknown / further analysis
+11,Greenschist,0.087,Construction (decorative stone / aggregate)
+12,Chert,0.066,Unknown / further analysis
+13,Rhyolite,0.128,Construction (crushed stone / aggregate)
+14,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+15,Amphibolite,0.065,Unknown / further analysis
+16,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+17,Shale,0.082,Construction (brick and cement production)
+18,Greywacke,0.051,Construction (building stone / aggregate)
+19,Marble,0.141,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+22,Turbidite,0.059,Construction (sedimentary rock aggregate)
+23,Oolite,0.082,Construction (limestone building stone)
+24,Marble,0.2,Construction (decorative stone / flooring / sculpture)
+25,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+26,Carbonatite,0.1,Unknown / further analysis
+27,Rhyolite,0.106,Construction (crushed stone / aggregate)
+28,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+29,Carbonatite,0.054,Unknown / further analysis
+30,Greywacke,0.074,Construction (building stone / aggregate)
+31,Chert,0.094,Unknown / further analysis
+0,Rhyolite,0.07,Construction (crushed stone / aggregate)
+1,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+2,Rhyolite,0.093,Construction (crushed stone / aggregate)
+3,Siltstone,0.073,Construction (building stone / aggregate)
+4,Rhyolite,0.102,Construction (crushed stone / aggregate)
+5,Rhyolite,0.087,Construction (crushed stone / aggregate)
+6,Greenschist,0.072,Construction (decorative stone / aggregate)
+7,Greenschist,0.083,Construction (decorative stone / aggregate)
+8,Breccia,0.078,Unknown / further analysis
+9,Anthracite,0.068,Unknown / further analysis
+10,Andesite,0.054,Unknown / further analysis
+11,Carbonatite,0.051,Unknown / further analysis
+12,Chalk,0.058,Unknown / further analysis
+13,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+15,Marble,0.092,Construction (decorative stone / flooring / sculpture)
+16,Tephrite,0.077,Construction (road aggregate)
+17,Greenschist,0.09,Construction (decorative stone / aggregate)
+18,Shale,0.065,Construction (brick and cement production)
+19,Greenschist,0.043,Construction (decorative stone / aggregate)
+20,Marble,0.04,Construction (decorative stone / flooring / sculpture)
+21,Rhyolite,0.089,Construction (crushed stone / aggregate)
+22,Rhyolite,0.106,Construction (crushed stone / aggregate)
+23,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+24,Tuff,0.06,Construction (lightweight building stone)
+25,Breccia,0.07,Unknown / further analysis
+26,Talc_carbonate,0.073,Mining (talc mineral extraction)
+27,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+28,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+29,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+30,Gneiss,0.041,Construction (dimension stone / building stone)
+31,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+0,Turbidite,0.067,Construction (sedimentary rock aggregate)
+1,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.129,Construction (decorative stone / flooring / sculpture)
+3,Chert,0.082,Unknown / further analysis
+4,Turbidite,0.099,Construction (sedimentary rock aggregate)
+5,Rhyolite,0.177,Construction (crushed stone / aggregate)
+6,Marble,0.12,Construction (decorative stone / flooring / sculpture)
+7,Shale,0.095,Construction (brick and cement production)
+8,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+9,Rhyolite,0.126,Construction (crushed stone / aggregate)
+10,Greywacke,0.076,Construction (building stone / aggregate)
+11,Mudstone,0.055,Construction (brick and clay material)
+12,Chert,0.07,Unknown / further analysis
+13,Coal,0.061,Unknown / further analysis
+14,Marble,0.159,Construction (decorative stone / flooring / sculpture)
+15,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+17,Turbidite,0.184,Construction (sedimentary rock aggregate)
+18,Rhyolite,0.111,Construction (crushed stone / aggregate)
+19,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.222,Construction (decorative stone / flooring / sculpture)
+22,Turbidite,0.105,Construction (sedimentary rock aggregate)
+23,Mudstone,0.05,Construction (brick and clay material)
+24,Chert,0.057,Unknown / further analysis
+25,Siltstone,0.081,Construction (building stone / aggregate)
+26,Turbidite,0.136,Construction (sedimentary rock aggregate)
+27,Marble,0.052,Construction (decorative stone / flooring / sculpture)
+28,Travertine,0.044,Construction (decorative building stone)
+29,Basalt,0.078,Unknown / further analysis
+30,Chert,0.063,Unknown / further analysis
+31,Turbidite,0.077,Construction (sedimentary rock aggregate)
+0,Shale,0.099,Construction (brick and cement production)
+1,Chert,0.062,Unknown / further analysis
+2,Rhyolite,0.101,Construction (crushed stone / aggregate)
+3,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+4,Basalt,0.077,Unknown / further analysis
+5,Mudstone,0.068,Construction (brick and clay material)
+6,Quartz_monzonite,0.066,Construction (building stone / aggregate)
+7,Quartzolite,0.06,Mining (silica resource)
+8,Greywacke,0.057,Construction (building stone / aggregate)
+9,Marble,0.111,Construction (decorative stone / flooring / sculpture)
+10,Rhyolite,0.077,Construction (crushed stone / aggregate)
+11,Eclogite,0.092,Unknown / further analysis
+12,Rhyolite,0.082,Construction (crushed stone / aggregate)
+13,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+14,Tuff,0.047,Construction (lightweight building stone)
+15,Oolite,0.041,Construction (limestone building stone)
+16,Oil_shale,0.085,Mining (petroleum and hydrocarbon extraction)
+17,Amphibolite,0.06,Unknown / further analysis
+18,Siltstone,0.061,Construction (building stone / aggregate)
+19,Rhyolite,0.078,Construction (crushed stone / aggregate)
+20,Oil_shale,0.074,Mining (petroleum and hydrocarbon extraction)
+21,Eclogite,0.118,Unknown / further analysis
+22,Oil_shale,0.078,Mining (petroleum and hydrocarbon extraction)
+23,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+24,Rhyolite,0.063,Construction (crushed stone / aggregate)
+25,Migmatite,0.065,Construction (decorative dimension stone)
+26,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+28,Oolite,0.083,Construction (limestone building stone)
+29,Breccia,0.094,Unknown / further analysis
+30,Talc_carbonate,0.063,Mining (talc mineral extraction)
+31,Breccia,0.057,Unknown / further analysis
+0,Migmatite,0.041,Construction (decorative dimension stone)
+1,Carbonatite,0.052,Unknown / further analysis
+2,Evaporite,0.082,Unknown / further analysis
+3,Oil_shale,0.087,Mining (petroleum and hydrocarbon extraction)
+4,Breccia,0.109,Unknown / further analysis
+5,Marble,0.132,Construction (decorative stone / flooring / sculpture)
+6,Siltstone,0.06,Construction (building stone / aggregate)
+7,Carbonatite,0.067,Unknown / further analysis
+8,Chert,0.058,Unknown / further analysis
+9,Mudstone,0.121,Construction (brick and clay material)
+10,Oolite,0.067,Construction (limestone building stone)
+11,Chert,0.11,Unknown / further analysis
+12,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+13,Shale,0.062,Construction (brick and cement production)
+14,Marble,0.05,Construction (decorative stone / flooring / sculpture)
+15,Migmatite,0.064,Construction (decorative dimension stone)
+16,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+17,Carbonatite,0.051,Unknown / further analysis
+18,Basalt,0.086,Unknown / further analysis
+19,Andesite,0.107,Unknown / further analysis
+20,Breccia,0.07,Unknown / further analysis
+21,Marble,0.055,Construction (decorative stone / flooring / sculpture)
+22,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+23,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+24,Breccia,0.056,Unknown / further analysis
+25,Greenschist,0.052,Construction (decorative stone / aggregate)
+26,Oolite,0.143,Construction (limestone building stone)
+27,Marble,0.13,Construction (decorative stone / flooring / sculpture)
+28,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+29,Coal,0.066,Unknown / further analysis
+30,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+31,Phyllite,0.067,Construction (roofing / decorative stone)
+0,Carbonatite,0.074,Unknown / further analysis
+1,Oolite,0.11,Construction (limestone building stone)
+2,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+3,Rhyolite,0.073,Construction (crushed stone / aggregate)
+4,Greenschist,0.062,Construction (decorative stone / aggregate)
+5,Oil_shale,0.168,Mining (petroleum and hydrocarbon extraction)
+6,Chert,0.079,Unknown / further analysis
+7,Chert,0.078,Unknown / further analysis
+8,Oil_shale,0.054,Mining (petroleum and hydrocarbon extraction)
+9,Rhyolite,0.07,Construction (crushed stone / aggregate)
+10,Breccia,0.091,Unknown / further analysis
+11,Greywacke,0.069,Construction (building stone / aggregate)
+12,Mudstone,0.079,Construction (brick and clay material)
+13,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+14,Oolite,0.055,Construction (limestone building stone)
+15,Marble,0.109,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+17,Shale,0.077,Construction (brick and cement production)
+18,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+19,Travertine,0.05,Construction (decorative building stone)
+20,Carbonatite,0.133,Unknown / further analysis
+21,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+22,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+23,Talc_carbonate,0.085,Mining (talc mineral extraction)
+24,Carbonatite,0.066,Unknown / further analysis
+25,Marble,0.117,Construction (decorative stone / flooring / sculpture)
+26,Carbonatite,0.097,Unknown / further analysis
+27,Carbonatite,0.117,Unknown / further analysis
+28,Carbonatite,0.053,Unknown / further analysis
+29,Tuff,0.07,Construction (lightweight building stone)
+30,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+31,Carbonatite,0.059,Unknown / further analysis
+0,Greenschist,0.056,Construction (decorative stone / aggregate)
+1,Mudstone,0.065,Construction (brick and clay material)
+2,Oolite,0.096,Construction (limestone building stone)
+3,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+4,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+6,Siltstone,0.104,Construction (building stone / aggregate)
+7,Marble,0.055,Construction (decorative stone / flooring / sculpture)
+8,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+9,Evaporite,0.087,Unknown / further analysis
+10,Rhyolite,0.096,Construction (crushed stone / aggregate)
+11,Greywacke,0.097,Construction (building stone / aggregate)
+12,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+13,Siltstone,0.096,Construction (building stone / aggregate)
+14,Marble,0.055,Construction (decorative stone / flooring / sculpture)
+15,Greenschist,0.071,Construction (decorative stone / aggregate)
+16,Marble,0.134,Construction (decorative stone / flooring / sculpture)
+17,Marble,0.171,Construction (decorative stone / flooring / sculpture)
+18,Oil_shale,0.088,Mining (petroleum and hydrocarbon extraction)
+19,Dolomite,0.064,Unknown / further analysis
+20,Greywacke,0.084,Construction (building stone / aggregate)
+21,Marble,0.116,Construction (decorative stone / flooring / sculpture)
+22,Oolite,0.063,Construction (limestone building stone)
+23,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+24,Greywacke,0.074,Construction (building stone / aggregate)
+25,Marble,0.235,Construction (decorative stone / flooring / sculpture)
+26,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+27,Oolite,0.069,Construction (limestone building stone)
+28,Chert,0.121,Unknown / further analysis
+29,Tuff,0.089,Construction (lightweight building stone)
+30,Marble,0.137,Construction (decorative stone / flooring / sculpture)
+31,Marble,0.13,Construction (decorative stone / flooring / sculpture)
+0,Carbonatite,0.125,Unknown / further analysis
+1,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.122,Construction (decorative stone / flooring / sculpture)
+3,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+4,Rhyolite,0.141,Construction (crushed stone / aggregate)
+5,Marble,0.135,Construction (decorative stone / flooring / sculpture)
+6,Rhyolite,0.118,Construction (crushed stone / aggregate)
+7,Carbonatite,0.087,Unknown / further analysis
+8,Greenschist,0.063,Construction (decorative stone / aggregate)
+9,Marble,0.132,Construction (decorative stone / flooring / sculpture)
+10,Greenschist,0.043,Construction (decorative stone / aggregate)
+11,Oil_shale,0.056,Mining (petroleum and hydrocarbon extraction)
+12,Marble,0.092,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.07,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.195,Construction (decorative stone / flooring / sculpture)
+15,Oil_shale,0.091,Mining (petroleum and hydrocarbon extraction)
+16,Marble,0.149,Construction (decorative stone / flooring / sculpture)
+17,Carbonatite,0.092,Unknown / further analysis
+18,Carbonatite,0.085,Unknown / further analysis
+19,Turbidite,0.065,Construction (sedimentary rock aggregate)
+20,Chert,0.088,Unknown / further analysis
+21,Greywacke,0.083,Construction (building stone / aggregate)
+22,Greywacke,0.108,Construction (building stone / aggregate)
+23,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+24,Greenschist,0.075,Construction (decorative stone / aggregate)
+25,Tuff,0.108,Construction (lightweight building stone)
+26,Marble,0.199,Construction (decorative stone / flooring / sculpture)
+27,Tuff,0.105,Construction (lightweight building stone)
+28,Carbonatite,0.089,Unknown / further analysis
+29,Marble,0.206,Construction (decorative stone / flooring / sculpture)
+30,Oil_shale,0.138,Mining (petroleum and hydrocarbon extraction)
+31,Marble,0.09,Construction (decorative stone / flooring / sculpture)
+0,Chert,0.079,Unknown / further analysis
+1,Marble,0.136,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.125,Construction (decorative stone / flooring / sculpture)
+3,Marble,0.126,Construction (decorative stone / flooring / sculpture)
+4,Marble,0.165,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.141,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.215,Construction (decorative stone / flooring / sculpture)
+7,Migmatite,0.072,Construction (decorative dimension stone)
+8,Marble,0.092,Construction (decorative stone / flooring / sculpture)
+9,Marble,0.218,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+11,Migmatite,0.061,Construction (decorative dimension stone)
+12,Siltstone,0.076,Construction (building stone / aggregate)
+13,Marble,0.099,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+15,Marble,0.135,Construction (decorative stone / flooring / sculpture)
+16,Carbonatite,0.114,Unknown / further analysis
+17,Turbidite,0.058,Construction (sedimentary rock aggregate)
+18,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+19,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+20,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+21,Shale,0.105,Construction (brick and cement production)
+22,Marble,0.136,Construction (decorative stone / flooring / sculpture)
+23,Chalk,0.063,Unknown / further analysis
+24,Marble,0.044,Construction (decorative stone / flooring / sculpture)
+25,Oolite,0.098,Construction (limestone building stone)
+26,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+27,Carbonatite,0.105,Unknown / further analysis
+28,Chalk,0.052,Unknown / further analysis
+29,Carbonatite,0.061,Unknown / further analysis
+30,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+31,Rhyolite,0.107,Construction (crushed stone / aggregate)
+0,Chalk,0.059,Unknown / further analysis
+1,Turbidite,0.106,Construction (sedimentary rock aggregate)
+2,Phyllite,0.073,Construction (roofing / decorative stone)
+3,Basalt,0.163,Unknown / further analysis
+4,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+5,Greenschist,0.067,Construction (decorative stone / aggregate)
+6,Basalt,0.09,Unknown / further analysis
+7,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+8,Granulite,0.06,Construction (high-grade metamorphic aggregate)
+9,Greenschist,0.062,Construction (decorative stone / aggregate)
+10,Siltstone,0.078,Construction (building stone / aggregate)
+11,Carbonatite,0.072,Unknown / further analysis
+12,Rhyolite,0.052,Construction (crushed stone / aggregate)
+13,Andesite,0.054,Unknown / further analysis
+14,Andesite,0.073,Unknown / further analysis
+15,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+17,Oolite,0.097,Construction (limestone building stone)
+18,Oil_shale,0.066,Mining (petroleum and hydrocarbon extraction)
+19,Slate,0.078,Construction (roof tiles / floor tiles)
+20,Greenschist,0.128,Construction (decorative stone / aggregate)
+21,Greenschist,0.108,Construction (decorative stone / aggregate)
+22,Marble,0.092,Construction (decorative stone / flooring / sculpture)
+23,Carbonatite,0.1,Unknown / further analysis
+24,Marble,0.091,Construction (decorative stone / flooring / sculpture)
+25,Marble,0.094,Construction (decorative stone / flooring / sculpture)
+26,Chert,0.081,Unknown / further analysis
+27,Siltstone,0.154,Construction (building stone / aggregate)
+28,Marble,0.138,Construction (decorative stone / flooring / sculpture)
+29,Basalt,0.128,Unknown / further analysis
+30,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+31,Shale,0.075,Construction (brick and cement production)
+0,Greenschist,0.069,Construction (decorative stone / aggregate)
+1,Tephrite,0.077,Construction (road aggregate)
+2,Rhyolite,0.114,Construction (crushed stone / aggregate)
+3,Oil_shale,0.072,Mining (petroleum and hydrocarbon extraction)
+4,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+5,Greenschist,0.05,Construction (decorative stone / aggregate)
+6,Rhyolite,0.12,Construction (crushed stone / aggregate)
+7,Coal,0.079,Unknown / further analysis
+8,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+9,Carbonatite,0.044,Unknown / further analysis
+10,Greywacke,0.087,Construction (building stone / aggregate)
+11,Rhyolite,0.182,Construction (crushed stone / aggregate)
+12,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+15,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+16,Rhyolite,0.07,Construction (crushed stone / aggregate)
+17,Marble,0.133,Construction (decorative stone / flooring / sculpture)
+18,Greywacke,0.054,Construction (building stone / aggregate)
+19,Pegmatite,0.053,"Mining (rare minerals such as lithium, feldspar)"
+20,Greywacke,0.046,Construction (building stone / aggregate)
+21,Marble,0.077,Construction (decorative stone / flooring / sculpture)
+22,Turbidite,0.067,Construction (sedimentary rock aggregate)
+23,Tuff,0.073,Construction (lightweight building stone)
+24,Shale,0.089,Construction (brick and cement production)
+25,Chert,0.05,Unknown / further analysis
+26,Marble,0.053,Construction (decorative stone / flooring / sculpture)
+27,Greenschist,0.075,Construction (decorative stone / aggregate)
+28,Marble,0.208,Construction (decorative stone / flooring / sculpture)
+29,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+30,Oolite,0.085,Construction (limestone building stone)
+31,Chert,0.074,Unknown / further analysis
+0,Greenschist,0.066,Construction (decorative stone / aggregate)
+1,Chert,0.064,Unknown / further analysis
+2,Amphibolite,0.083,Unknown / further analysis
+3,Marble,0.077,Construction (decorative stone / flooring / sculpture)
+4,Tuff,0.104,Construction (lightweight building stone)
+5,Oolite,0.155,Construction (limestone building stone)
+6,Oil_shale,0.076,Mining (petroleum and hydrocarbon extraction)
+7,Carbonatite,0.067,Unknown / further analysis
+8,Chert,0.057,Unknown / further analysis
+9,Evaporite,0.102,Unknown / further analysis
+10,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+11,Tuff,0.072,Construction (lightweight building stone)
+12,Marble,0.103,Construction (decorative stone / flooring / sculpture)
+13,Chert,0.071,Unknown / further analysis
+14,Mudstone,0.158,Construction (brick and clay material)
+15,Mudstone,0.063,Construction (brick and clay material)
+16,Marble,0.091,Construction (decorative stone / flooring / sculpture)
+17,Turbidite,0.054,Construction (sedimentary rock aggregate)
+18,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+19,Chert,0.103,Unknown / further analysis
+20,Greenschist,0.132,Construction (decorative stone / aggregate)
+21,Dolomite,0.06,Unknown / further analysis
+22,Carbonatite,0.106,Unknown / further analysis
+23,Andesite,0.098,Unknown / further analysis
+24,Chert,0.084,Unknown / further analysis
+25,Carbonatite,0.084,Unknown / further analysis
+26,Turbidite,0.075,Construction (sedimentary rock aggregate)
+27,Greenschist,0.05,Construction (decorative stone / aggregate)
+28,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+29,Oolite,0.099,Construction (limestone building stone)
+30,Siltstone,0.085,Construction (building stone / aggregate)
+31,Shale,0.055,Construction (brick and cement production)
+0,Carbonatite,0.089,Unknown / further analysis
+1,Chert,0.067,Unknown / further analysis
+2,Oil_shale,0.066,Mining (petroleum and hydrocarbon extraction)
+3,Carbonatite,0.097,Unknown / further analysis
+4,Greenschist,0.042,Construction (decorative stone / aggregate)
+5,Chert,0.054,Unknown / further analysis
+6,Talc_carbonate,0.059,Mining (talc mineral extraction)
+7,Basalt,0.048,Unknown / further analysis
+8,Breccia,0.053,Unknown / further analysis
+9,Carbonatite,0.057,Unknown / further analysis
+10,Breccia,0.087,Unknown / further analysis
+11,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+12,Chalk,0.071,Unknown / further analysis
+13,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+14,Chalk,0.061,Unknown / further analysis
+15,Marble,0.087,Construction (decorative stone / flooring / sculpture)
+16,Greywacke,0.09,Construction (building stone / aggregate)
+17,Chert,0.081,Unknown / further analysis
+18,Rhyolite,0.075,Construction (crushed stone / aggregate)
+19,Greenschist,0.05,Construction (decorative stone / aggregate)
+20,Siltstone,0.093,Construction (building stone / aggregate)
+21,Siltstone,0.084,Construction (building stone / aggregate)
+22,Greywacke,0.076,Construction (building stone / aggregate)
+23,Siltstone,0.065,Construction (building stone / aggregate)
+24,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+25,Rhyolite,0.068,Construction (crushed stone / aggregate)
+26,Chalk,0.11,Unknown / further analysis
+27,Anthracite,0.062,Unknown / further analysis
+28,Greywacke,0.066,Construction (building stone / aggregate)
+29,Tuff,0.079,Construction (lightweight building stone)
+30,Mudstone,0.129,Construction (brick and clay material)
+31,Diamictite,0.075,Unknown / further analysis
+0,Mudstone,0.073,Construction (brick and clay material)
+1,Breccia,0.06,Unknown / further analysis
+2,Tephrite,0.094,Construction (road aggregate)
+3,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+4,Chert,0.073,Unknown / further analysis
+5,Mudstone,0.065,Construction (brick and clay material)
+6,Siltstone,0.091,Construction (building stone / aggregate)
+7,Greenschist,0.05,Construction (decorative stone / aggregate)
+8,Rhyolite,0.07,Construction (crushed stone / aggregate)
+9,Rhyolite,0.062,Construction (crushed stone / aggregate)
+10,Tuff,0.061,Construction (lightweight building stone)
+11,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+12,Anthracite,0.043,Unknown / further analysis
+13,Rhyolite,0.084,Construction (crushed stone / aggregate)
+14,Marble,0.146,Construction (decorative stone / flooring / sculpture)
+15,Chert,0.065,Unknown / further analysis
+16,Siltstone,0.083,Construction (building stone / aggregate)
+17,Turbidite,0.091,Construction (sedimentary rock aggregate)
+18,Siltstone,0.075,Construction (building stone / aggregate)
+19,Chalk,0.053,Unknown / further analysis
+20,Breccia,0.082,Unknown / further analysis
+21,Porphyry,0.102,Mining (copper and metal ore deposits)
+22,Marble,0.07,Construction (decorative stone / flooring / sculpture)
+23,Breccia,0.065,Unknown / further analysis
+24,Marble,0.119,Construction (decorative stone / flooring / sculpture)
+25,Breccia,0.059,Unknown / further analysis
+26,Greenschist,0.085,Construction (decorative stone / aggregate)
+27,Siltstone,0.066,Construction (building stone / aggregate)
+28,Eclogite,0.07,Unknown / further analysis
+29,Siltstone,0.066,Construction (building stone / aggregate)
+30,Rhyolite,0.076,Construction (crushed stone / aggregate)
+31,Rhyolite,0.057,Construction (crushed stone / aggregate)
+0,Oolite,0.072,Construction (limestone building stone)
+1,Rhyolite,0.094,Construction (crushed stone / aggregate)
+2,Andesite,0.091,Unknown / further analysis
+3,Turbidite,0.07,Construction (sedimentary rock aggregate)
+4,Andesite,0.059,Unknown / further analysis
+5,Komatiite,0.055,Unknown / further analysis
+6,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+7,Turbidite,0.1,Construction (sedimentary rock aggregate)
+8,Rhyolite,0.074,Construction (crushed stone / aggregate)
+9,Andesite,0.089,Unknown / further analysis
+10,Marble,0.097,Construction (decorative stone / flooring / sculpture)
+11,Tuff,0.063,Construction (lightweight building stone)
+12,Andesite,0.063,Unknown / further analysis
+13,Andesite,0.066,Unknown / further analysis
+14,Talc_carbonate,0.055,Mining (talc mineral extraction)
+15,Rhyolite,0.072,Construction (crushed stone / aggregate)
+16,Rhyolite,0.084,Construction (crushed stone / aggregate)
+17,Marble,0.121,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.125,Construction (decorative stone / flooring / sculpture)
+19,Rhyolite,0.064,Construction (crushed stone / aggregate)
+20,Rhyolite,0.074,Construction (crushed stone / aggregate)
+21,Breccia,0.085,Unknown / further analysis
+22,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+23,Rhyolite,0.076,Construction (crushed stone / aggregate)
+24,Andesite,0.157,Unknown / further analysis
+25,Carbonatite,0.06,Unknown / further analysis
+26,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+27,Greywacke,0.088,Construction (building stone / aggregate)
+28,Tuff,0.06,Construction (lightweight building stone)
+29,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+30,Rhyolite,0.073,Construction (crushed stone / aggregate)
+31,Turbidite,0.095,Construction (sedimentary rock aggregate)
+0,Rhyolite,0.114,Construction (crushed stone / aggregate)
+1,Rhyolite,0.081,Construction (crushed stone / aggregate)
+2,Andesite,0.072,Unknown / further analysis
+3,Greenschist,0.078,Construction (decorative stone / aggregate)
+4,Chert,0.083,Unknown / further analysis
+5,Turbidite,0.064,Construction (sedimentary rock aggregate)
+6,Mudstone,0.066,Construction (brick and clay material)
+7,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+8,Porphyry,0.094,Mining (copper and metal ore deposits)
+9,Turbidite,0.104,Construction (sedimentary rock aggregate)
+10,Tuff,0.077,Construction (lightweight building stone)
+11,Rhyolite,0.061,Construction (crushed stone / aggregate)
+12,Oolite,0.073,Construction (limestone building stone)
+13,Marble,0.123,Construction (decorative stone / flooring / sculpture)
+14,Siltstone,0.089,Construction (building stone / aggregate)
+15,Oolite,0.066,Construction (limestone building stone)
+16,Oolite,0.07,Construction (limestone building stone)
+17,Andesite,0.073,Unknown / further analysis
+18,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+19,Greenschist,0.076,Construction (decorative stone / aggregate)
+20,Breccia,0.073,Unknown / further analysis
+21,Greenschist,0.087,Construction (decorative stone / aggregate)
+22,Breccia,0.09,Unknown / further analysis
+23,Breccia,0.07,Unknown / further analysis
+24,Carbonatite,0.111,Unknown / further analysis
+25,Breccia,0.052,Unknown / further analysis
+26,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+27,Mudstone,0.107,Construction (brick and clay material)
+28,Tephrite,0.062,Construction (road aggregate)
+29,Siltstone,0.069,Construction (building stone / aggregate)
+30,Chalk,0.097,Unknown / further analysis
+31,Carbonatite,0.071,Unknown / further analysis
+0,Anthracite,0.058,Unknown / further analysis
+1,Quartz_diorite,0.069,Construction (dimension stone)
+2,Greenschist,0.063,Construction (decorative stone / aggregate)
+3,Eclogite,0.075,Unknown / further analysis
+4,Breccia,0.056,Unknown / further analysis
+5,Breccia,0.05,Unknown / further analysis
+6,Eclogite,0.054,Unknown / further analysis
+7,Oil_shale,0.076,Mining (petroleum and hydrocarbon extraction)
+8,Breccia,0.059,Unknown / further analysis
+9,Porphyry,0.062,Mining (copper and metal ore deposits)
+10,Turbidite,0.135,Construction (sedimentary rock aggregate)
+11,Rhyolite,0.069,Construction (crushed stone / aggregate)
+12,Rhyolite,0.069,Construction (crushed stone / aggregate)
+13,Greenschist,0.094,Construction (decorative stone / aggregate)
+14,Siltstone,0.068,Construction (building stone / aggregate)
+15,Andesite,0.069,Unknown / further analysis
+16,Greywacke,0.046,Construction (building stone / aggregate)
+17,Travertine,0.041,Construction (decorative building stone)
+18,Breccia,0.055,Unknown / further analysis
+19,Greenschist,0.079,Construction (decorative stone / aggregate)
+20,Breccia,0.068,Unknown / further analysis
+21,Andesite,0.077,Unknown / further analysis
+22,Anthracite,0.056,Unknown / further analysis
+23,Oolite,0.072,Construction (limestone building stone)
+24,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+25,Evaporite,0.103,Unknown / further analysis
+26,Breccia,0.073,Unknown / further analysis
+27,Tuff,0.056,Construction (lightweight building stone)
+28,Greywacke,0.072,Construction (building stone / aggregate)
+29,Oolite,0.101,Construction (limestone building stone)
+30,Greywacke,0.076,Construction (building stone / aggregate)
+31,Amphibolite,0.075,Unknown / further analysis
+0,Oolite,0.063,Construction (limestone building stone)
+1,Carbonatite,0.046,Unknown / further analysis
+2,Breccia,0.088,Unknown / further analysis
+3,Eclogite,0.061,Unknown / further analysis
+4,Siltstone,0.053,Construction (building stone / aggregate)
+5,Breccia,0.088,Unknown / further analysis
+6,Breccia,0.064,Unknown / further analysis
+7,Eclogite,0.071,Unknown / further analysis
+8,Greenschist,0.082,Construction (decorative stone / aggregate)
+9,Amphibolite,0.086,Unknown / further analysis
+10,Breccia,0.123,Unknown / further analysis
+11,Breccia,0.061,Unknown / further analysis
+12,Marble,0.136,Construction (decorative stone / flooring / sculpture)
+13,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+14,Carbonatite,0.087,Unknown / further analysis
+15,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+16,Breccia,0.104,Unknown / further analysis
+17,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+19,Quartz_monzonite,0.061,Construction (building stone / aggregate)
+20,Marble,0.097,Construction (decorative stone / flooring / sculpture)
+21,Chert,0.064,Unknown / further analysis
+22,Rhyolite,0.063,Construction (crushed stone / aggregate)
+23,Rhyolite,0.085,Construction (crushed stone / aggregate)
+24,Andesite,0.064,Unknown / further analysis
+25,Basalt,0.082,Unknown / further analysis
+26,Oolite,0.058,Construction (limestone building stone)
+27,Breccia,0.087,Unknown / further analysis
+28,Shale,0.103,Construction (brick and cement production)
+29,Breccia,0.079,Unknown / further analysis
+30,Carbonatite,0.107,Unknown / further analysis
+31,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+0,Mudstone,0.065,Construction (brick and clay material)
+1,Siltstone,0.083,Construction (building stone / aggregate)
+2,Greywacke,0.07,Construction (building stone / aggregate)
+3,Carbonatite,0.05,Unknown / further analysis
+4,Greenschist,0.116,Construction (decorative stone / aggregate)
+5,Breccia,0.069,Unknown / further analysis
+6,Eclogite,0.059,Unknown / further analysis
+7,Eclogite,0.064,Unknown / further analysis
+8,Quartz_diorite,0.052,Construction (dimension stone)
+9,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+10,Chert,0.053,Unknown / further analysis
+11,Mudstone,0.061,Construction (brick and clay material)
+12,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+13,Breccia,0.058,Unknown / further analysis
+14,Mudstone,0.062,Construction (brick and clay material)
+15,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+17,Tephrite,0.081,Construction (road aggregate)
+18,Greywacke,0.053,Construction (building stone / aggregate)
+19,Siltstone,0.072,Construction (building stone / aggregate)
+20,Mudstone,0.084,Construction (brick and clay material)
+21,Marble,0.099,Construction (decorative stone / flooring / sculpture)
+22,Oolite,0.049,Construction (limestone building stone)
+23,Greenschist,0.128,Construction (decorative stone / aggregate)
+24,Andesite,0.115,Unknown / further analysis
+25,Breccia,0.064,Unknown / further analysis
+26,Breccia,0.061,Unknown / further analysis
+27,Greenschist,0.061,Construction (decorative stone / aggregate)
+28,Shale,0.073,Construction (brick and cement production)
+29,Breccia,0.105,Unknown / further analysis
+30,Marble,0.042,Construction (decorative stone / flooring / sculpture)
+31,Greenschist,0.103,Construction (decorative stone / aggregate)
+0,Marble,0.07,Construction (decorative stone / flooring / sculpture)
+1,Marble,0.144,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+3,Amphibolite,0.077,Unknown / further analysis
+4,Chalk,0.055,Unknown / further analysis
+5,Eclogite,0.051,Unknown / further analysis
+6,Breccia,0.08,Unknown / further analysis
+7,Siltstone,0.075,Construction (building stone / aggregate)
+8,Rhyolite,0.059,Construction (crushed stone / aggregate)
+9,Greenschist,0.11,Construction (decorative stone / aggregate)
+10,Marble,0.142,Construction (decorative stone / flooring / sculpture)
+11,Marble,0.108,Construction (decorative stone / flooring / sculpture)
+12,Siltstone,0.053,Construction (building stone / aggregate)
+13,Breccia,0.062,Unknown / further analysis
+14,Andesite,0.057,Unknown / further analysis
+15,Chert,0.081,Unknown / further analysis
+16,Andesite,0.128,Unknown / further analysis
+17,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+18,Rhyolite,0.077,Construction (crushed stone / aggregate)
+19,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+20,Tuff,0.084,Construction (lightweight building stone)
+21,Tuff,0.071,Construction (lightweight building stone)
+22,Rhyolite,0.1,Construction (crushed stone / aggregate)
+23,Marble,0.117,Construction (decorative stone / flooring / sculpture)
+24,Siltstone,0.121,Construction (building stone / aggregate)
+25,Chalk,0.061,Unknown / further analysis
+26,Carbonatite,0.099,Unknown / further analysis
+27,Marble,0.099,Construction (decorative stone / flooring / sculpture)
+28,Tephrite,0.064,Construction (road aggregate)
+29,Mudstone,0.066,Construction (brick and clay material)
+30,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+31,Talc_carbonate,0.109,Mining (talc mineral extraction)
+0,Rhyolite,0.065,Construction (crushed stone / aggregate)
+1,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+2,Carbonatite,0.09,Unknown / further analysis
+3,Oil_shale,0.112,Mining (petroleum and hydrocarbon extraction)
+4,Evaporite,0.065,Unknown / further analysis
+5,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+6,Marble,0.174,Construction (decorative stone / flooring / sculpture)
+7,Turbidite,0.17,Construction (sedimentary rock aggregate)
+8,Carbonatite,0.074,Unknown / further analysis
+9,Oolite,0.072,Construction (limestone building stone)
+10,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+11,Tuff,0.133,Construction (lightweight building stone)
+12,Turbidite,0.057,Construction (sedimentary rock aggregate)
+13,Oolite,0.066,Construction (limestone building stone)
+14,Greenschist,0.047,Construction (decorative stone / aggregate)
+15,Breccia,0.065,Unknown / further analysis
+16,Chert,0.076,Unknown / further analysis
+17,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+18,Turbidite,0.066,Construction (sedimentary rock aggregate)
+19,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+20,Rhyolite,0.153,Construction (crushed stone / aggregate)
+21,Marble,0.089,Construction (decorative stone / flooring / sculpture)
+22,Greywacke,0.087,Construction (building stone / aggregate)
+23,Chalk,0.111,Unknown / further analysis
+24,Carbonatite,0.095,Unknown / further analysis
+25,Eclogite,0.117,Unknown / further analysis
+26,Greenschist,0.054,Construction (decorative stone / aggregate)
+27,Breccia,0.087,Unknown / further analysis
+28,Rhyolite,0.056,Construction (crushed stone / aggregate)
+29,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+30,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+31,Oolite,0.06,Construction (limestone building stone)
+0,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+1,Mudstone,0.05,Construction (brick and clay material)
+2,Marble,0.083,Construction (decorative stone / flooring / sculpture)
+3,Rhyolite,0.071,Construction (crushed stone / aggregate)
+4,Oolite,0.059,Construction (limestone building stone)
+5,Chert,0.051,Unknown / further analysis
+6,Andesite,0.076,Unknown / further analysis
+7,Rhyolite,0.095,Construction (crushed stone / aggregate)
+8,Breccia,0.091,Unknown / further analysis
+9,Breccia,0.045,Unknown / further analysis
+10,Carbonatite,0.069,Unknown / further analysis
+11,Chert,0.057,Unknown / further analysis
+12,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+13,Chert,0.059,Unknown / further analysis
+14,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+15,Breccia,0.045,Unknown / further analysis
+16,Breccia,0.059,Unknown / further analysis
+17,Tuff,0.068,Construction (lightweight building stone)
+18,Mudstone,0.066,Construction (brick and clay material)
+19,Breccia,0.091,Unknown / further analysis
+20,Rhyolite,0.061,Construction (crushed stone / aggregate)
+21,Greenschist,0.054,Construction (decorative stone / aggregate)
+22,Greenschist,0.056,Construction (decorative stone / aggregate)
+23,Rhyolite,0.095,Construction (crushed stone / aggregate)
+24,Greenschist,0.084,Construction (decorative stone / aggregate)
+25,Mudstone,0.06,Construction (brick and clay material)
+26,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+27,Breccia,0.064,Unknown / further analysis
+28,Tuff,0.074,Construction (lightweight building stone)
+29,Rhyolite,0.056,Construction (crushed stone / aggregate)
+30,Breccia,0.065,Unknown / further analysis
+31,Marble,0.095,Construction (decorative stone / flooring / sculpture)
+0,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+1,Rhyolite,0.053,Construction (crushed stone / aggregate)
+2,Tuff,0.084,Construction (lightweight building stone)
+3,Oolite,0.07,Construction (limestone building stone)
+4,Rhyolite,0.071,Construction (crushed stone / aggregate)
+5,Greenschist,0.062,Construction (decorative stone / aggregate)
+6,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+7,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+8,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+9,Tuff,0.054,Construction (lightweight building stone)
+10,Evaporite,0.053,Unknown / further analysis
+11,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+12,Marble,0.163,Construction (decorative stone / flooring / sculpture)
+13,Rhyolite,0.082,Construction (crushed stone / aggregate)
+14,Turbidite,0.066,Construction (sedimentary rock aggregate)
+15,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+16,Oil_shale,0.072,Mining (petroleum and hydrocarbon extraction)
+17,Greywacke,0.058,Construction (building stone / aggregate)
+18,Oolite,0.062,Construction (limestone building stone)
+19,Greenschist,0.061,Construction (decorative stone / aggregate)
+20,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.08,Construction (decorative stone / flooring / sculpture)
+22,Tephrite,0.06,Construction (road aggregate)
+23,Oolite,0.071,Construction (limestone building stone)
+24,Carbonatite,0.069,Unknown / further analysis
+25,Rhyolite,0.182,Construction (crushed stone / aggregate)
+26,Tuff,0.066,Construction (lightweight building stone)
+27,Pumice,0.076,Construction (lightweight concrete aggregate)
+28,Mudstone,0.126,Construction (brick and clay material)
+29,Siltstone,0.121,Construction (building stone / aggregate)
+30,Rhyolite,0.065,Construction (crushed stone / aggregate)
+31,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+0,Greywacke,0.056,Construction (building stone / aggregate)
+1,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+3,Greenschist,0.061,Construction (decorative stone / aggregate)
+4,Talc_carbonate,0.086,Mining (talc mineral extraction)
+5,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+6,Chert,0.073,Unknown / further analysis
+7,Talc_carbonate,0.099,Mining (talc mineral extraction)
+8,Mudstone,0.092,Construction (brick and clay material)
+9,Tuff,0.071,Construction (lightweight building stone)
+10,Greenschist,0.062,Construction (decorative stone / aggregate)
+11,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+12,Marble,0.111,Construction (decorative stone / flooring / sculpture)
+13,Oil_shale,0.067,Mining (petroleum and hydrocarbon extraction)
+14,Tuff,0.125,Construction (lightweight building stone)
+15,Breccia,0.056,Unknown / further analysis
+16,Mudstone,0.076,Construction (brick and clay material)
+17,Komatiite,0.054,Unknown / further analysis
+18,Tuff,0.059,Construction (lightweight building stone)
+19,Marble,0.17,Construction (decorative stone / flooring / sculpture)
+20,Anthracite,0.074,Unknown / further analysis
+21,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+22,Greenschist,0.058,Construction (decorative stone / aggregate)
+23,Anthracite,0.08,Unknown / further analysis
+24,Marble,0.096,Construction (decorative stone / flooring / sculpture)
+25,Oolite,0.071,Construction (limestone building stone)
+26,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+27,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+28,Chert,0.123,Unknown / further analysis
+29,Chert,0.056,Unknown / further analysis
+30,Carbonatite,0.067,Unknown / further analysis
+31,Amphibolite,0.145,Unknown / further analysis
+0,Dolomite,0.076,Unknown / further analysis
+1,Mudstone,0.061,Construction (brick and clay material)
+2,Breccia,0.076,Unknown / further analysis
+3,Marble,0.092,Construction (decorative stone / flooring / sculpture)
+4,Carbonatite,0.054,Unknown / further analysis
+5,Breccia,0.075,Unknown / further analysis
+6,Andesite,0.053,Unknown / further analysis
+7,Chert,0.059,Unknown / further analysis
+8,Diamictite,0.069,Unknown / further analysis
+9,Tuff,0.062,Construction (lightweight building stone)
+10,Mudstone,0.076,Construction (brick and clay material)
+11,Tephrite,0.059,Construction (road aggregate)
+12,Anthracite,0.065,Unknown / further analysis
+13,Marble,0.108,Construction (decorative stone / flooring / sculpture)
+14,Evaporite,0.12,Unknown / further analysis
+15,Marble,0.109,Construction (decorative stone / flooring / sculpture)
+16,Chert,0.079,Unknown / further analysis
+17,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+18,Mudstone,0.05,Construction (brick and clay material)
+19,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+20,Rhyolite,0.079,Construction (crushed stone / aggregate)
+21,Turbidite,0.136,Construction (sedimentary rock aggregate)
+22,Oolite,0.041,Construction (limestone building stone)
+23,Carbonatite,0.088,Unknown / further analysis
+24,Rhyolite,0.111,Construction (crushed stone / aggregate)
+25,Marble,0.052,Construction (decorative stone / flooring / sculpture)
+26,Rhyolite,0.078,Construction (crushed stone / aggregate)
+27,Travertine,0.044,Construction (decorative building stone)
+28,Marble,0.129,Construction (decorative stone / flooring / sculpture)
+29,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+30,Turbidite,0.099,Construction (sedimentary rock aggregate)
+31,Shale,0.095,Construction (brick and cement production)
+0,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+1,Mudstone,0.055,Construction (brick and clay material)
+2,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+3,Turbidite,0.184,Construction (sedimentary rock aggregate)
+4,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+6,Oolite,0.073,Construction (limestone building stone)
+7,Marble,0.159,Construction (decorative stone / flooring / sculpture)
+8,Breccia,0.088,Unknown / further analysis
+9,Marble,0.048,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.156,Construction (decorative stone / flooring / sculpture)
+11,Rhyolite,0.09,Construction (crushed stone / aggregate)
+12,Rhyolite,0.08,Construction (crushed stone / aggregate)
+13,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+14,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+15,Eclogite,0.118,Unknown / further analysis
+16,Rhyolite,0.063,Construction (crushed stone / aggregate)
+17,Carbonatite,0.099,Unknown / further analysis
+18,Rhyolite,0.059,Construction (crushed stone / aggregate)
+19,Amphibolite,0.083,Unknown / further analysis
+20,Rhyolite,0.101,Construction (crushed stone / aggregate)
+21,Greywacke,0.057,Construction (building stone / aggregate)
+22,Marble,0.159,Construction (decorative stone / flooring / sculpture)
+23,Rhyolite,0.059,Construction (crushed stone / aggregate)
+24,Shale,0.099,Construction (brick and cement production)
+25,Basalt,0.077,Unknown / further analysis
+26,Mudstone,0.068,Construction (brick and clay material)
+27,Marble,0.112,Construction (decorative stone / flooring / sculpture)
+28,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+29,Oil_shale,0.072,Mining (petroleum and hydrocarbon extraction)
+30,Turbidite,0.141,Construction (sedimentary rock aggregate)
+31,Chert,0.07,Unknown / further analysis
+0,Basalt,0.07,Unknown / further analysis
+1,Quartzolite,0.06,Mining (silica resource)
+2,Carbonatite,0.111,Unknown / further analysis
+3,Marble,0.16,Construction (decorative stone / flooring / sculpture)
+4,Turbidite,0.105,Construction (sedimentary rock aggregate)
+5,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+6,Rhyolite,0.092,Construction (crushed stone / aggregate)
+7,Basalt,0.111,Unknown / further analysis
+8,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+9,Rhyolite,0.177,Construction (crushed stone / aggregate)
+10,Migmatite,0.065,Construction (decorative dimension stone)
+11,Quartz_diorite,0.048,Construction (dimension stone)
+12,Rhyolite,0.066,Construction (crushed stone / aggregate)
+13,Rhyolite,0.054,Construction (crushed stone / aggregate)
+14,Talc_carbonate,0.118,Mining (talc mineral extraction)
+15,Breccia,0.073,Unknown / further analysis
+16,Turbidite,0.061,Construction (sedimentary rock aggregate)
+17,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.051,Construction (decorative stone / flooring / sculpture)
+19,Rhyolite,0.065,Construction (crushed stone / aggregate)
+20,Rhyolite,0.049,Construction (crushed stone / aggregate)
+21,Mudstone,0.066,Construction (brick and clay material)
+22,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+23,Andesite,0.098,Unknown / further analysis
+24,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+25,Tuff,0.084,Construction (lightweight building stone)
+26,Marble,0.081,Construction (decorative stone / flooring / sculpture)
+27,Rhyolite,0.069,Construction (crushed stone / aggregate)
+28,Turbidite,0.085,Construction (sedimentary rock aggregate)
+29,Greenschist,0.076,Construction (decorative stone / aggregate)
+30,Chert,0.067,Unknown / further analysis
+31,Eclogite,0.077,Unknown / further analysis
+0,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+1,Andesite,0.064,Unknown / further analysis
+2,Marble,0.057,Construction (decorative stone / flooring / sculpture)
+3,Breccia,0.069,Unknown / further analysis
+4,Andesite,0.078,Unknown / further analysis
+5,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+6,Oolite,0.045,Construction (limestone building stone)
+7,Greywacke,0.059,Construction (building stone / aggregate)
+8,Oolite,0.076,Construction (limestone building stone)
+9,Greenschist,0.071,Construction (decorative stone / aggregate)
+10,Oolite,0.142,Construction (limestone building stone)
+11,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+12,Tuff,0.089,Construction (lightweight building stone)
+13,Carbonatite,0.066,Unknown / further analysis
+14,Oolite,0.101,Construction (limestone building stone)
+15,Greenschist,0.072,Construction (decorative stone / aggregate)
+16,Oolite,0.067,Construction (limestone building stone)
+17,Greywacke,0.083,Construction (building stone / aggregate)
+18,Mudstone,0.073,Construction (brick and clay material)
+19,Greenschist,0.076,Construction (decorative stone / aggregate)
+20,Evaporite,0.061,Unknown / further analysis
+21,Greywacke,0.074,Construction (building stone / aggregate)
+22,Siltstone,0.058,Construction (building stone / aggregate)
+23,Rhyolite,0.056,Construction (crushed stone / aggregate)
+24,Oolite,0.134,Construction (limestone building stone)
+25,Greywacke,0.059,Construction (building stone / aggregate)
+26,Oolite,0.129,Construction (limestone building stone)
+27,Greywacke,0.088,Construction (building stone / aggregate)
+28,Breccia,0.102,Unknown / further analysis
+29,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+30,Marble,0.15,Construction (decorative stone / flooring / sculpture)
+31,Chalk,0.06,Unknown / further analysis
+0,Greywacke,0.072,Construction (building stone / aggregate)
+1,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.19,Construction (decorative stone / flooring / sculpture)
+3,Breccia,0.073,Unknown / further analysis
+4,Marble,0.063,Construction (decorative stone / flooring / sculpture)
+5,Marble,0.138,Construction (decorative stone / flooring / sculpture)
+6,Chalk,0.063,Unknown / further analysis
+7,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+8,Chert,0.083,Unknown / further analysis
+9,Greenschist,0.099,Construction (decorative stone / aggregate)
+10,Diamictite,0.059,Unknown / further analysis
+11,Sandstone,0.075,Construction (building stone)
+12,Breccia,0.05,Unknown / further analysis
+13,Chert,0.077,Unknown / further analysis
+14,Basalt,0.085,Unknown / further analysis
+15,Greywacke,0.063,Construction (building stone / aggregate)
+16,Turbidite,0.058,Construction (sedimentary rock aggregate)
+17,Chalk,0.063,Unknown / further analysis
+18,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+19,Carbonatite,0.047,Unknown / further analysis
+20,Rhyolite,0.071,Construction (crushed stone / aggregate)
+21,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+22,Marble,0.095,Construction (decorative stone / flooring / sculpture)
+23,Rhyolite,0.071,Construction (crushed stone / aggregate)
+24,Turbidite,0.061,Construction (sedimentary rock aggregate)
+25,Marble,0.1,Construction (decorative stone / flooring / sculpture)
+26,Chert,0.062,Unknown / further analysis
+27,Greenschist,0.067,Construction (decorative stone / aggregate)
+28,Quartzolite,0.048,Mining (silica resource)
+29,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+30,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+31,Turbidite,0.094,Construction (sedimentary rock aggregate)
+0,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+1,Chert,0.039,Unknown / further analysis
+2,Oil_shale,0.096,Mining (petroleum and hydrocarbon extraction)
+3,Marble,0.05,Construction (decorative stone / flooring / sculpture)
+4,Greenschist,0.051,Construction (decorative stone / aggregate)
+5,Diamictite,0.053,Unknown / further analysis
+6,Granulite,0.05,Construction (high-grade metamorphic aggregate)
+7,Marble,0.044,Construction (decorative stone / flooring / sculpture)
+8,Migmatite,0.055,Construction (decorative dimension stone)
+9,Greenschist,0.082,Construction (decorative stone / aggregate)
+10,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+11,Carbonatite,0.106,Unknown / further analysis
+12,Greenschist,0.073,Construction (decorative stone / aggregate)
+13,Breccia,0.053,Unknown / further analysis
+14,Marble,0.061,Construction (decorative stone / flooring / sculpture)
+15,Mudstone,0.065,Construction (brick and clay material)
+16,Turbidite,0.106,Construction (sedimentary rock aggregate)
+17,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+18,Siltstone,0.076,Construction (building stone / aggregate)
+19,Carbonatite,0.079,Unknown / further analysis
+20,Rhyolite,0.092,Construction (crushed stone / aggregate)
+21,Carbonatite,0.101,Unknown / further analysis
+22,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+23,Chert,0.057,Unknown / further analysis
+24,Breccia,0.151,Unknown / further analysis
+25,Greenschist,0.069,Construction (decorative stone / aggregate)
+26,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+27,Carbonatite,0.068,Unknown / further analysis
+28,Rhyolite,0.08,Construction (crushed stone / aggregate)
+29,Breccia,0.077,Unknown / further analysis
+30,Marble,0.117,Construction (decorative stone / flooring / sculpture)
+31,Mudstone,0.062,Construction (brick and clay material)
+0,Marble,0.07,Construction (decorative stone / flooring / sculpture)
+1,Mudstone,0.088,Construction (brick and clay material)
+2,Turbidite,0.095,Construction (sedimentary rock aggregate)
+3,Greenschist,0.106,Construction (decorative stone / aggregate)
+4,Oolite,0.076,Construction (limestone building stone)
+5,Tuff,0.067,Construction (lightweight building stone)
+6,Rhyolite,0.111,Construction (crushed stone / aggregate)
+7,Breccia,0.058,Unknown / further analysis
+8,Marble,0.1,Construction (decorative stone / flooring / sculpture)
+9,Marble,0.119,Construction (decorative stone / flooring / sculpture)
+10,Rhyolite,0.075,Construction (crushed stone / aggregate)
+11,Carbonatite,0.117,Unknown / further analysis
+12,Oil_shale,0.077,Mining (petroleum and hydrocarbon extraction)
+13,Rhyolite,0.103,Construction (crushed stone / aggregate)
+14,Greenschist,0.09,Construction (decorative stone / aggregate)
+15,Chert,0.065,Unknown / further analysis
+16,Rhyolite,0.057,Construction (crushed stone / aggregate)
+17,Carbonatite,0.081,Unknown / further analysis
+18,Tuff,0.116,Construction (lightweight building stone)
+19,Greywacke,0.076,Construction (building stone / aggregate)
+20,Marble,0.104,Construction (decorative stone / flooring / sculpture)
+21,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+22,Marble,0.114,Construction (decorative stone / flooring / sculpture)
+23,Shale,0.11,Construction (brick and cement production)
+24,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+25,Marble,0.106,Construction (decorative stone / flooring / sculpture)
+26,Mudstone,0.069,Construction (brick and clay material)
+27,Marble,0.069,Construction (decorative stone / flooring / sculpture)
+28,Oolite,0.065,Construction (limestone building stone)
+29,Sandstone,0.056,Construction (building stone)
+30,Carbonatite,0.077,Unknown / further analysis
+31,Mudstone,0.063,Construction (brick and clay material)
+0,Breccia,0.053,Unknown / further analysis
+1,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+2,Marble,0.058,Construction (decorative stone / flooring / sculpture)
+3,Carbonatite,0.11,Unknown / further analysis
+4,Shale,0.051,Construction (brick and cement production)
+5,Basalt,0.068,Unknown / further analysis
+6,Turbidite,0.105,Construction (sedimentary rock aggregate)
+7,Marble,0.117,Construction (decorative stone / flooring / sculpture)
+8,Marble,0.107,Construction (decorative stone / flooring / sculpture)
+9,Greywacke,0.098,Construction (building stone / aggregate)
+10,Marble,0.131,Construction (decorative stone / flooring / sculpture)
+11,Greenschist,0.074,Construction (decorative stone / aggregate)
+12,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+13,Carbonatite,0.081,Unknown / further analysis
+14,Oil_shale,0.079,Mining (petroleum and hydrocarbon extraction)
+15,Carbonatite,0.117,Unknown / further analysis
+16,Rhyolite,0.099,Construction (crushed stone / aggregate)
+17,Siltstone,0.07,Construction (building stone / aggregate)
+18,Marble,0.079,Construction (decorative stone / flooring / sculpture)
+19,Rhyolite,0.083,Construction (crushed stone / aggregate)
+20,Siltstone,0.072,Construction (building stone / aggregate)
+21,Rhyolite,0.073,Construction (crushed stone / aggregate)
+22,Marble,0.13,Construction (decorative stone / flooring / sculpture)
+23,Turbidite,0.063,Construction (sedimentary rock aggregate)
+24,Amphibolite,0.043,Unknown / further analysis
+25,Oolite,0.091,Construction (limestone building stone)
+26,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+27,Carbonatite,0.062,Unknown / further analysis
+28,Siltstone,0.112,Construction (building stone / aggregate)
+29,Quartz_diorite,0.06,Construction (dimension stone)
+30,Greywacke,0.083,Construction (building stone / aggregate)
+31,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+0,Breccia,0.074,Unknown / further analysis
+1,Marble,0.102,Construction (decorative stone / flooring / sculpture)
+2,Amphibolite,0.048,Unknown / further analysis
+3,Marble,0.075,Construction (decorative stone / flooring / sculpture)
+4,Greenschist,0.06,Construction (decorative stone / aggregate)
+5,Breccia,0.076,Unknown / further analysis
+6,Turbidite,0.123,Construction (sedimentary rock aggregate)
+7,Basalt,0.078,Unknown / further analysis
+8,Oolite,0.054,Construction (limestone building stone)
+9,Carbonatite,0.075,Unknown / further analysis
+10,Anthracite,0.103,Unknown / further analysis
+11,Oil_shale,0.067,Mining (petroleum and hydrocarbon extraction)
+12,Marble,0.146,Construction (decorative stone / flooring / sculpture)
+13,Coal,0.068,Unknown / further analysis
+14,Blueschist,0.043,Unknown / further analysis
+15,Tuff,0.078,Construction (lightweight building stone)
+16,Phyllite,0.071,Construction (roofing / decorative stone)
+17,Chert,0.089,Unknown / further analysis
+18,Marble,0.067,Construction (decorative stone / flooring / sculpture)
+19,Carbonatite,0.096,Unknown / further analysis
+20,Carbonatite,0.075,Unknown / further analysis
+21,Oolite,0.058,Construction (limestone building stone)
+22,Oolite,0.087,Construction (limestone building stone)
+23,Marble,0.123,Construction (decorative stone / flooring / sculpture)
+24,Marble,0.118,Construction (decorative stone / flooring / sculpture)
+25,Amphibolite,0.057,Unknown / further analysis
+26,Marble,0.137,Construction (decorative stone / flooring / sculpture)
+27,Oolite,0.121,Construction (limestone building stone)
+28,Phyllite,0.06,Construction (roofing / decorative stone)
+29,Siltstone,0.068,Construction (building stone / aggregate)
+30,Rhyolite,0.078,Construction (crushed stone / aggregate)
+31,Greenschist,0.063,Construction (decorative stone / aggregate)
+0,Marble,0.065,Construction (decorative stone / flooring / sculpture)
+1,Rhyolite,0.17,Construction (crushed stone / aggregate)
+2,Marble,0.13,Construction (decorative stone / flooring / sculpture)
+3,Carbonatite,0.085,Unknown / further analysis
+4,Mudstone,0.17,Construction (brick and clay material)
+5,Phyllite,0.185,Construction (roofing / decorative stone)
+6,Mudstone,0.076,Construction (brick and clay material)
+7,Marble,0.082,Construction (decorative stone / flooring / sculpture)
+8,Shale,0.132,Construction (brick and cement production)
+9,Marble,0.188,Construction (decorative stone / flooring / sculpture)
+10,Oolite,0.122,Construction (limestone building stone)
+11,Greywacke,0.12,Construction (building stone / aggregate)
+12,Rhyolite,0.116,Construction (crushed stone / aggregate)
+13,Chert,0.073,Unknown / further analysis
+14,Chert,0.09,Unknown / further analysis
+15,Greywacke,0.099,Construction (building stone / aggregate)
+16,Carbonatite,0.046,Unknown / further analysis
+17,Tuff,0.073,Construction (lightweight building stone)
+18,Greenschist,0.083,Construction (decorative stone / aggregate)
+19,Marble,0.175,Construction (decorative stone / flooring / sculpture)
+20,Carbonatite,0.107,Unknown / further analysis
+21,Siltstone,0.077,Construction (building stone / aggregate)
+22,Mudstone,0.069,Construction (brick and clay material)
+23,Turbidite,0.069,Construction (sedimentary rock aggregate)
+24,Siltstone,0.086,Construction (building stone / aggregate)
+25,Marble,0.089,Construction (decorative stone / flooring / sculpture)
+26,Quartz_diorite,0.054,Construction (dimension stone)
+27,Andesite,0.068,Unknown / further analysis
+28,Andesite,0.075,Unknown / further analysis
+29,Oolite,0.058,Construction (limestone building stone)
+30,Chert,0.063,Unknown / further analysis
+31,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+0,Marble,0.101,Construction (decorative stone / flooring / sculpture)
+1,Marble,0.067,Construction (decorative stone / flooring / sculpture)
+2,Talc_carbonate,0.082,Mining (talc mineral extraction)
+3,Migmatite,0.066,Construction (decorative dimension stone)
+4,Andesite,0.095,Unknown / further analysis
+5,Greenschist,0.075,Construction (decorative stone / aggregate)
+6,Breccia,0.083,Unknown / further analysis
+7,Anthracite,0.054,Unknown / further analysis
+8,Marble,0.097,Construction (decorative stone / flooring / sculpture)
+9,Rhyolite,0.114,Construction (crushed stone / aggregate)
+10,Oolite,0.067,Construction (limestone building stone)
+11,Carbonatite,0.173,Unknown / further analysis
+12,Anthracite,0.053,Unknown / further analysis
+13,Siltstone,0.064,Construction (building stone / aggregate)
+14,Marble,0.133,Construction (decorative stone / flooring / sculpture)
+15,Oolite,0.063,Construction (limestone building stone)
+16,Breccia,0.079,Unknown / further analysis
+17,Greenschist,0.075,Construction (decorative stone / aggregate)
+18,Rhyolite,0.116,Construction (crushed stone / aggregate)
+19,Chert,0.1,Unknown / further analysis
+20,Carbonatite,0.16,Unknown / further analysis
+21,Eclogite,0.123,Unknown / further analysis
+22,Rhyolite,0.101,Construction (crushed stone / aggregate)
+23,Talc_carbonate,0.044,Mining (talc mineral extraction)
+24,Tephrite,0.065,Construction (road aggregate)
+25,Greenschist,0.09,Construction (decorative stone / aggregate)
+26,Marble,0.097,Construction (decorative stone / flooring / sculpture)
+27,Breccia,0.086,Unknown / further analysis
+28,Tephrite,0.084,Construction (road aggregate)
+29,Breccia,0.066,Unknown / further analysis
+30,Breccia,0.069,Unknown / further analysis
+31,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+0,Rhyolite,0.08,Construction (crushed stone / aggregate)
+1,Andesite,0.055,Unknown / further analysis
+2,Siltstone,0.066,Construction (building stone / aggregate)
+3,Greenschist,0.076,Construction (decorative stone / aggregate)
+4,Marble,0.064,Construction (decorative stone / flooring / sculpture)
+5,Basalt,0.093,Unknown / further analysis
+6,Shale,0.056,Construction (brick and cement production)
+7,Tuff,0.067,Construction (lightweight building stone)
+8,Eclogite,0.067,Unknown / further analysis
+9,Turbidite,0.119,Construction (sedimentary rock aggregate)
+10,Marble,0.073,Construction (decorative stone / flooring / sculpture)
+11,Greenschist,0.063,Construction (decorative stone / aggregate)
+12,Siltstone,0.07,Construction (building stone / aggregate)
+13,Marble,0.084,Construction (decorative stone / flooring / sculpture)
+14,Diamictite,0.074,Unknown / further analysis
+15,Basalt,0.077,Unknown / further analysis
+16,Mudstone,0.068,Construction (brick and clay material)
+17,Tuff,0.073,Construction (lightweight building stone)
+18,Oil_shale,0.081,Mining (petroleum and hydrocarbon extraction)
+19,Eclogite,0.108,Unknown / further analysis
+20,Rhyolite,0.069,Construction (crushed stone / aggregate)
+21,Turbidite,0.106,Construction (sedimentary rock aggregate)
+22,Marble,0.077,Construction (decorative stone / flooring / sculpture)
+23,Chert,0.062,Unknown / further analysis
+24,Chert,0.05,Unknown / further analysis
+25,Oil_shale,0.08,Mining (petroleum and hydrocarbon extraction)
+26,Turbidite,0.069,Construction (sedimentary rock aggregate)
+27,Siltstone,0.05,Construction (building stone / aggregate)
+28,Marble,0.113,Construction (decorative stone / flooring / sculpture)
+29,Oil_shale,0.178,Mining (petroleum and hydrocarbon extraction)
+30,Basalt,0.051,Unknown / further analysis
+31,Basalt,0.078,Unknown / further analysis
+0,Basalt,0.109,Unknown / further analysis
+1,Chert,0.054,Unknown / further analysis
+2,Shale,0.076,Construction (brick and cement production)
+3,Turbidite,0.088,Construction (sedimentary rock aggregate)
+4,Turbidite,0.052,Construction (sedimentary rock aggregate)
+5,Oil_shale,0.083,Mining (petroleum and hydrocarbon extraction)
+6,Marble,0.06,Construction (decorative stone / flooring / sculpture)
+7,Basalt,0.109,Unknown / further analysis
+8,Eclogite,0.076,Unknown / further analysis
+9,Marble,0.056,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.136,Construction (decorative stone / flooring / sculpture)
+11,Eclogite,0.07,Unknown / further analysis
+12,Basalt,0.063,Unknown / further analysis
+13,Slate,0.061,Construction (roof tiles / floor tiles)
+14,Turbidite,0.087,Construction (sedimentary rock aggregate)
+15,Oil_shale,0.088,Mining (petroleum and hydrocarbon extraction)
+16,Turbidite,0.065,Construction (sedimentary rock aggregate)
+17,Breccia,0.092,Unknown / further analysis
+18,Marble,0.078,Construction (decorative stone / flooring / sculpture)
+19,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+20,Rhyolite,0.053,Construction (crushed stone / aggregate)
+21,Rhyolite,0.062,Construction (crushed stone / aggregate)
+22,Rhyolite,0.085,Construction (crushed stone / aggregate)
+23,Tephrite,0.055,Construction (road aggregate)
+24,Shale,0.049,Construction (brick and cement production)
+25,Breccia,0.049,Unknown / further analysis
+26,Andesite,0.086,Unknown / further analysis
+27,Carbonatite,0.081,Unknown / further analysis
+28,Mudstone,0.079,Construction (brick and clay material)
+29,Andesite,0.047,Unknown / further analysis
+30,Marble,0.052,Construction (decorative stone / flooring / sculpture)
+31,Siltstone,0.057,Construction (building stone / aggregate)
+0,Andesite,0.105,Unknown / further analysis
+1,Mudstone,0.061,Construction (brick and clay material)
+2,Tephrite,0.045,Construction (road aggregate)
+3,Quartz_diorite,0.093,Construction (dimension stone)
+4,Tephrite,0.101,Construction (road aggregate)
+5,Siltstone,0.089,Construction (building stone / aggregate)
+6,Breccia,0.086,Unknown / further analysis
+7,Tuff,0.072,Construction (lightweight building stone)
+8,Andesite,0.063,Unknown / further analysis
+9,Tephrite,0.078,Construction (road aggregate)
+10,Breccia,0.092,Unknown / further analysis
+11,Rhyolite,0.052,Construction (crushed stone / aggregate)
+12,Pumice,0.068,Construction (lightweight concrete aggregate)
+13,Rhyolite,0.068,Construction (crushed stone / aggregate)
+14,Siltstone,0.057,Construction (building stone / aggregate)
+15,Tephrite,0.079,Construction (road aggregate)
+16,Shale,0.107,Construction (brick and cement production)
+17,Marble,0.067,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.071,Construction (decorative stone / flooring / sculpture)
+19,Marble,0.054,Construction (decorative stone / flooring / sculpture)
+20,Greywacke,0.074,Construction (building stone / aggregate)
+21,Rhyolite,0.093,Construction (crushed stone / aggregate)
+22,Rhyolite,0.057,Construction (crushed stone / aggregate)
+23,Marble,0.059,Construction (decorative stone / flooring / sculpture)
+24,Anthracite,0.05,Unknown / further analysis
+25,Mudstone,0.072,Construction (brick and clay material)
+26,Greywacke,0.086,Construction (building stone / aggregate)
+27,Mudstone,0.068,Construction (brick and clay material)
+28,Greywacke,0.057,Construction (building stone / aggregate)
+29,Oolite,0.049,Construction (limestone building stone)
+30,Shale,0.054,Construction (brick and cement production)
+31,Basalt,0.118,Unknown / further analysis
+0,Breccia,0.077,Unknown / further analysis
+1,Greenschist,0.055,Construction (decorative stone / aggregate)
+2,Greenschist,0.118,Construction (decorative stone / aggregate)
+3,Breccia,0.072,Unknown / further analysis
+4,Tuff,0.05,Construction (lightweight building stone)
+5,Oil_shale,0.198,Mining (petroleum and hydrocarbon extraction)
+6,Oolite,0.052,Construction (limestone building stone)
+7,Turbidite,0.054,Construction (sedimentary rock aggregate)
+8,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+9,Marble,0.173,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.105,Construction (decorative stone / flooring / sculpture)
+11,Carbonatite,0.124,Unknown / further analysis
+12,Turbidite,0.091,Construction (sedimentary rock aggregate)
+13,Migmatite,0.064,Construction (decorative dimension stone)
+14,Marble,0.076,Construction (decorative stone / flooring / sculpture)
+15,Carbonatite,0.064,Unknown / further analysis
+16,Marble,0.074,Construction (decorative stone / flooring / sculpture)
+17,Marble,0.265,Construction (decorative stone / flooring / sculpture)
+18,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+19,Mudstone,0.053,Construction (brick and clay material)
+20,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+21,Shale,0.128,Construction (brick and cement production)
+22,Marble,0.106,Construction (decorative stone / flooring / sculpture)
+23,Turbidite,0.049,Construction (sedimentary rock aggregate)
+24,Mudstone,0.045,Construction (brick and clay material)
+25,Marble,0.233,Construction (decorative stone / flooring / sculpture)
+26,Turbidite,0.069,Construction (sedimentary rock aggregate)
+27,Dolomite,0.069,Unknown / further analysis
+28,Mudstone,0.096,Construction (brick and clay material)
+29,Chert,0.083,Unknown / further analysis
+30,Siltstone,0.097,Construction (building stone / aggregate)
+31,Shale,0.045,Construction (brick and cement production)
+0,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+1,Carbonatite,0.104,Unknown / further analysis
+2,Oil_shale,0.113,Mining (petroleum and hydrocarbon extraction)
+3,Breccia,0.079,Unknown / further analysis
+4,Marble,0.045,Construction (decorative stone / flooring / sculpture)
+5,Greywacke,0.088,Construction (building stone / aggregate)
+6,Turbidite,0.068,Construction (sedimentary rock aggregate)
+7,Marble,0.116,Construction (decorative stone / flooring / sculpture)
+8,Greenschist,0.082,Construction (decorative stone / aggregate)
+9,Marble,0.085,Construction (decorative stone / flooring / sculpture)
+10,Marble,0.15,Construction (decorative stone / flooring / sculpture)
+11,Marble,0.116,Construction (decorative stone / flooring / sculpture)
+12,Mudstone,0.065,Construction (brick and clay material)
+13,Turbidite,0.072,Construction (sedimentary rock aggregate)
+14,Chalk,0.069,Unknown / further analysis
+15,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+16,Marble,0.068,Construction (decorative stone / flooring / sculpture)
+17,Turbidite,0.058,Construction (sedimentary rock aggregate)
+18,Marble,0.072,Construction (decorative stone / flooring / sculpture)
+19,Marble,0.124,Construction (decorative stone / flooring / sculpture)
+20,Phyllite,0.063,Construction (roofing / decorative stone)
+21,Chalk,0.102,Unknown / further analysis
+22,Eclogite,0.101,Unknown / further analysis
+23,Siltstone,0.078,Construction (building stone / aggregate)
+24,Marble,0.108,Construction (decorative stone / flooring / sculpture)
+25,Basalt,0.068,Unknown / further analysis
+26,Chalk,0.101,Unknown / further analysis
+27,Marble,0.124,Construction (decorative stone / flooring / sculpture)
+28,Chert,0.09,Unknown / further analysis
+29,Rhyolite,0.595,Construction (crushed stone / aggregate)
+30,Rhyolite,0.07,Construction (crushed stone / aggregate)
+31,Amphibolite,0.129,Unknown / further analysis
+0,Marble,0.088,Construction (decorative stone / flooring / sculpture)
+1,Coal,0.076,Unknown / further analysis
+2,Evaporite,0.105,Unknown / further analysis
+3,Tuff,0.091,Construction (lightweight building stone)
+4,Oil_shale,0.076,Mining (petroleum and hydrocarbon extraction)
+5,Greenschist,0.104,Construction (decorative stone / aggregate)
+6,Eclogite,0.082,Unknown / further analysis
+7,Migmatite,0.153,Construction (decorative dimension stone)
+8,Carbonatite,0.111,Unknown / further analysis
+9,Marble,0.062,Construction (decorative stone / flooring / sculpture)
+10,Migmatite,0.098,Construction (decorative dimension stone)
+11,Tephrite,0.056,Construction (road aggregate)
+12,Greenschist,0.059,Construction (decorative stone / aggregate)
+13,Marble,0.189,Construction (decorative stone / flooring / sculpture)
+14,Turbidite,0.076,Construction (sedimentary rock aggregate)
+15,Marble,0.095,Construction (decorative stone / flooring / sculpture)
+16,Carbonatite,0.054,Unknown / further analysis
+17,Marble,0.093,Construction (decorative stone / flooring / sculpture)
+18,Greenschist,0.101,Construction (decorative stone / aggregate)
+19,Marble,0.166,Construction (decorative stone / flooring / sculpture)
+20,Sandstone,0.054,Construction (building stone)
+21,Shale,0.061,Construction (brick and cement production)
+22,Migmatite,0.102,Construction (decorative dimension stone)
+23,Rhyolite,0.107,Construction (crushed stone / aggregate)
+24,Greywacke,0.081,Construction (building stone / aggregate)
+25,Greywacke,0.071,Construction (building stone / aggregate)
+26,Carbonatite,0.072,Unknown / further analysis
+27,Oil_shale,0.084,Mining (petroleum and hydrocarbon extraction)
+28,Marble,0.086,Construction (decorative stone / flooring / sculpture)
+29,Carbonatite,0.105,Unknown / further analysis
+30,Marble,0.132,Construction (decorative stone / flooring / sculpture)
+31,Carbonatite,0.06,Unknown / further analysis
+0,Basalt,0.13,Unknown / further analysis
+1,Basalt,0.057,Unknown / further analysis
+2,Marble,0.066,Construction (decorative stone / flooring / sculpture)
+3,Tuff,0.096,Construction (lightweight building stone)
+4,Oil_shale,0.06,Mining (petroleum and hydrocarbon extraction)
+5,Dolomite,0.056,Unknown / further analysis
+6,Coal,0.066,Unknown / further analysis
